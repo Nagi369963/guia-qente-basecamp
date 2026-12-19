@@ -3,58 +3,129 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>QENTE BASECAMP — Programa de Actividades</title>
+  <title>QENTE BASECAMP — Guía de Caminatas</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="hero">
+  <!-- Navegación fija -->
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a href="#inicio" class="brand">
+        <img src="assets/logo.png" alt="Logo Qente Basecamp" />
+        <span>QENTE BASECAMP</span>
+      </a>
+      <div class="nav-links">
+        <a href="#resumen">Resumen</a>
+        <a href="#rutas">Rutas</a>
+        <a href="#consejos">Consejos</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Portada -->
+  <header id="inicio" class="hero">
     <div class="container hero-inner">
-      <img src="assets/logo.png" alt="Logo Qente Basecamp" class="logo" />
+      <img src="assets/logo.png" alt="Logo de Qente Basecamp" class="logo" />
       <p class="eyebrow">ADVENTURE LODGING & TOURS</p>
       <h1>QENTE BASECAMP</h1>
       <p class="lead">
-        Bienvenido a la Casa Hacienda Q’ente. Descubre nuestros cuatro senderos hacia
-        complejos arqueológicos poco visitados, casi de uso exclusivo y de acceso cercano.
+        Bienvenido a la Casa Hacienda Q’ente. Si nos visitas por primera vez, aquí tienes
+        nuestro programa de 4 caminatas hacia complejos arqueológicos muy poco visitados,
+        casi de uso exclusivo y a poca distancia del hospedaje.
       </p>
-      <nav class="hero-actions" aria-label="Navegación principal">
-        <a href="#ruta-a" class="btn primary">Ruta A</a>
-        <a href="#ruta-b" class="btn ghost">Ruta B</a>
-        <a href="#ruta-c" class="btn ghost">Ruta C</a>
-        <a href="#ruta-d" class="btn ghost">Ruta D</a>
-      </nav>
+      <div class="hero-actions">
+        <a href="#rutas" class="btn primary">Explorar las 4 rutas</a>
+        <a href="#resumen" class="btn ghost">Ver comparativa</a>
+      </div>
     </div>
   </header>
 
   <main class="container">
-    <section id="programa" class="section">
+    <!-- Apartado 1: Resumen rápido -->
+    <section id="resumen" class="section">
       <div class="section-head">
         <h2>Programa de actividades: Caminatas desde la Hacienda Q’ente</h2>
         <p>
-          Contamos con 4 senderos habilitados para el deleite de nuestros visitantes. Todos los
-          complejos arqueológicos se encuentran muy cerca de la Casa Hacienda y son de fácil acceso
-          en la mayoría de los casos.
+          Todos los recorridos parten y retornan a la Casa Hacienda. Elige la ruta según
+          el tiempo disponible y el nivel de caminata que prefieras.
         </p>
       </div>
 
-      <div class="routes-grid">
+      <div class="summary-grid">
+        <button class="summary-card" data-jump="ruta-a">
+          <span class="badge">Ruta A</span>
+          <h3>Q’entemayo</h3>
+          <p class="summary-meta">1 km · ~2 horas</p>
+          <p class="summary-note">Camino de las Orquídeas y trono de baño del Inca.</p>
+        </button>
+
+        <button class="summary-card" data-jump="ruta-b">
+          <span class="badge">Ruta B</span>
+          <h3>Q’oriwayrachina y Torontoy</h3>
+          <p class="summary-meta">3.5 km · ~3 horas</p>
+          <p class="summary-note">Escalinatas en roca viva y palacio de 52 ángulos.</p>
+        </button>
+
+        <button class="summary-card" data-jump="ruta-c">
+          <span class="badge">Ruta C</span>
+          <h3>Patallaqta y Pulpitiyoq</h3>
+          <p class="summary-meta">6 km · ~4 horas</p>
+          <p class="summary-note">Poblado Inca, centro ceremonial y acueductos.</p>
+        </button>
+
+        <button class="summary-card" data-jump="ruta-d">
+          <span class="badge">Ruta D</span>
+          <h3>Waynaq’ente y Machuq’ente</h3>
+          <p class="summary-meta">5 km · 4 a 5 horas</p>
+          <p class="summary-note">Caídas de agua, cantería fina y centro ceremonial.</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- Apartado 2: Rutas por secciones / pestañas -->
+    <section id="rutas" class="section">
+      <div class="section-head">
+        <h2>Detalle de cada ruta</h2>
+        <p>Selecciona un apartado para ver su recorrido y galería de fotos.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Selector de rutas">
+        <button class="tab active" data-filter="all" role="tab" aria-selected="true">Ver todas</button>
+        <button class="tab" data-filter="ruta-a" role="tab" aria-selected="false">Ruta A</button>
+        <button class="tab" data-filter="ruta-b" role="tab" aria-selected="false">Ruta B</button>
+        <button class="tab" data-filter="ruta-c" role="tab" aria-selected="false">Ruta C</button>
+        <button class="tab" data-filter="ruta-d" role="tab" aria-selected="false">Ruta D</button>
+      </div>
+
+      <div class="routes-stack">
         <!-- RUTA A -->
-        <article id="ruta-a" class="route-card">
+        <article id="ruta-a" class="route-card" data-route="ruta-a">
           <div class="route-header">
-            <span class="badge">Ruta A</span>
-            <h3>Camino de las Orquídeas y Q’entemayo</h3>
-            <p class="meta">Distancia: 1 km · Tiempo aproximado: 2 horas</p>
+            <div>
+              <span class="badge">Ruta A</span>
+              <h3>Camino de las Orquídeas y Q’entemayo</h3>
+            </div>
+            <div class="pills">
+              <span class="pill">Distancia: 1 km</span>
+              <span class="pill">Duración: ~2 horas</span>
+            </div>
           </div>
-          <p class="route-desc">
-            Se parte desde la Casa Hacienda por la margen izquierda del río Urubamba, siguiendo la
-            trocha denominada <strong>Camino de las Orquídeas</strong>. Se recorre un trayecto de
-            1 km hacia el sector de Q’entemayo, donde se visualizan terrazas agrícolas recientemente
-            intervenidas y puestas en valor, además del trono de baño del Inca de Q’entemayo. Se
-            continúa hasta el río Sapuchayoc, parte del Camino Inca piso de valle (margen
-            izquierda), para luego retornar a la Casa Hacienda.
-          </p>
+
+          <div class="route-body">
+            <p>
+              Se parte desde la Casa Hacienda por la margen izquierda del río Urubamba,
+              siguiendo la trocha denominada <strong>Camino de las Orquídeas</strong>.
+              Se recorre 1 km hacia el sector de <strong>Q’entemayo</strong>, donde se observan
+              terrazas agrícolas recientemente intervenidas y puestas en valor, además del
+              <strong>trono de baño del Inca de Q’entemayo</strong>. Luego se continúa hasta el
+              río Sapuchayoc (parte del Camino Inca piso de valle, margen izquierda) y se
+              retorna a la Casa Hacienda.
+            </p>
+          </div>
+
           <div class="gallery">
             <figure class="photo-slot">
-              <img src="assets/rutas/ruta-a/camino-inca-pampa-media-luna.jpg" alt="Sendero Camino Inca paralelo al sector Pampa de Media Luna" loading="lazy" />
+              <img src="assets/rutas/ruta-a/camino-inca-pampa-media-luna.jpg" alt="Sendero Camino Inca, paralelo al sector Pampa de Media Luna" loading="lazy" />
               <figcaption>Sendero Camino Inca, paralelo al sector denominado Pampa de Media Luna.</figcaption>
             </figure>
             <figure class="photo-slot">
@@ -65,23 +136,32 @@
         </article>
 
         <!-- RUTA B -->
-        <article id="ruta-b" class="route-card">
+        <article id="ruta-b" class="route-card" data-route="ruta-b">
           <div class="route-header">
-            <span class="badge">Ruta B</span>
-            <h3>Q’oriwayrachina y Torontoy</h3>
-            <p class="meta">Distancia: 3.5 km · Tiempo aproximado: 3 horas</p>
+            <div>
+              <span class="badge">Ruta B</span>
+              <h3>Q’oriwayrachina y Torontoy</h3>
+            </div>
+            <div class="pills">
+              <span class="pill">Distancia: 3.5 km</span>
+              <span class="pill">Duración: ~3 horas</span>
+            </div>
           </div>
-          <p class="route-desc">
-            Se inicia en la Casa Hacienda en dirección al puente; al cruzar el río se encuentran
-            unos escalones de piedra a la izquierda hacia <strong>Q’oriwayrachina</strong>. Se
-            continúa caminando por la falda del cerro en la margen derecha del río hacia el centro
-            arqueológico de <strong>Torontoy</strong>, completando un recorrido total de 3.5 km.
-            Luego se retoma el Camino Inca para iniciar el retorno a la Casa Hacienda.
-          </p>
+
+          <div class="route-body">
+            <p>
+              Se inicia en la Casa Hacienda en dirección al puente. Al cruzar el río, unos
+              escalones de piedra a la izquierda conducen hacia <strong>Q’oriwayrachina</strong>.
+              Se continúa caminando por la falda del cerro en la margen derecha del río hasta
+              el centro arqueológico de <strong>Torontoy</strong>, completando 3.5 km. Desde allí
+              se retoma el Camino Inca para regresar a la Casa Hacienda.
+            </p>
+          </div>
+
           <div class="gallery">
             <figure class="photo-slot">
-              <img src="assets/rutas/ruta-b/escalinatas-qorihuayrachina.jpg" alt="Escalinatas de acceso en roca viva a Q'orihuayrachina" loading="lazy" />
-              <figcaption>Escalinatas de acceso enclavadas en roca viva hacia el complejo arqueológico de Q’orihuayrachina.</figcaption>
+              <img src="assets/rutas/ruta-b/escalinatas-qorihuayrachina.jpg" alt="Escalinatas de acceso en roca viva hacia Q'orihuayrachina" loading="lazy" />
+              <figcaption>Escalinatas de acceso, enclavadas en roca viva, hacia el complejo arqueológico de Q’orihuayrachina.</figcaption>
             </figure>
             <figure class="photo-slot">
               <img src="assets/rutas/ruta-b/porton-torontoy.jpg" alt="Portón de entrada al complejo arqueológico de Torontoy" loading="lazy" />
@@ -89,26 +169,35 @@
             </figure>
             <figure class="photo-slot">
               <img src="assets/rutas/ruta-b/palacio-torontoy.jpg" alt="Palacio principal de Torontoy con salón de 52 ángulos" loading="lazy" />
-              <figcaption>Palacio principal de Torontoy; se observa parte del salón con 52 ángulos que forma parte de su infraestructura.</figcaption>
+              <figcaption>Palacio principal de Torontoy; se observa parte del salón con 52 ángulos que conforma su infraestructura.</figcaption>
             </figure>
           </div>
         </article>
 
         <!-- RUTA C -->
-        <article id="ruta-c" class="route-card">
+        <article id="ruta-c" class="route-card" data-route="ruta-c">
           <div class="route-header">
-            <span class="badge">Ruta C</span>
-            <h3>Patallaqta (Q’ente Marca) y Pulpitiyoq</h3>
-            <p class="meta">Distancia: 6 km · Tiempo aproximado: 4 horas</p>
+            <div>
+              <span class="badge">Ruta C</span>
+              <h3>Patallaqta (Q’ente Marca) y Pulpitiyoq</h3>
+            </div>
+            <div class="pills">
+              <span class="pill">Distancia: 6 km</span>
+              <span class="pill">Duración: ~4 horas</span>
+            </div>
           </div>
-          <p class="route-desc">
-            Partiendo de la Casa Hacienda se continúa aguas arriba por la margen izquierda del río
-            Vilcanota en dirección a la comunidad de Huayllabamba, visitando el poblado Inca de
-            <strong>Patallaqta (Q’ente Marca)</strong>, complejo arqueológico destinado a la
-            población que construyó Machupicchu. También se visita el centro ceremonial y de
-            sacrificios de <strong>Pulpitiyoq</strong> y parte del acueducto con túneles y rompe
-            gradientes que rodea Patallaqta, antes de retornar a la Casa Hacienda.
-          </p>
+
+          <div class="route-body">
+            <p>
+              Partiendo de la Casa Hacienda se avanza aguas arriba por la margen izquierda del
+              río Vilcanota, en dirección a la comunidad de Huayllabamba, visitando el poblado
+              Inca de <strong>Patallaqta (Q’ente Marca)</strong>, asentamiento destinado a la
+              población que construyó Machupicchu. El recorrido incluye el centro ceremonial y
+              de sacrificios de <strong>Pulpitiyoq</strong> y parte del acueducto con túneles y
+              rompe gradientes que rodea Patallaqta, antes de retornar a la Casa Hacienda.
+            </p>
+          </div>
+
           <div class="gallery">
             <figure class="photo-slot">
               <img src="assets/rutas/ruta-c/patallaqta.jpg" alt="Centro arqueológico de Patallaqta" loading="lazy" />
@@ -122,21 +211,30 @@
         </article>
 
         <!-- RUTA D -->
-        <article id="ruta-d" class="route-card">
+        <article id="ruta-d" class="route-card" data-route="ruta-d">
           <div class="route-header">
-            <span class="badge">Ruta D</span>
-            <h3>Waynaq’ente, Machuq’ente y Tiendachayoq</h3>
-            <p class="meta">Distancia: 5 km · Tiempo aproximado: 4 a 5 horas</p>
+            <div>
+              <span class="badge">Ruta D</span>
+              <h3>Waynaq’ente, Machuq’ente y Tiendachayoq</h3>
+            </div>
+            <div class="pills">
+              <span class="pill">Distancia: 5 km</span>
+              <span class="pill">Duración: 4 a 5 horas</span>
+            </div>
           </div>
-          <p class="route-desc">
-            Saliendo de la Casa Hacienda, se toma el camino que atraviesa las terrazas incas por el
-            lado izquierdo aguas abajo del río Vilcanota y se continúa por un Camino Inca con
-            pontonería para aguas pluviales, ascendiendo hacia <strong>Waynaq’ente</strong>. En el
-            recorrido se pasa por <strong>Machuq’ente</strong> (con caídas de agua, construcciones de
-            cantería fina y un centro ceremonial) y por el complejo arqueológico de
-            <strong>Tiendachayoq</strong> durante el ascenso. El retorno se realiza por un sendero
-            menos empinado que cruza caídas de agua por la parte media del cerro.
-          </p>
+
+          <div class="route-body">
+            <p>
+              Saliendo de la Casa Hacienda se toma el camino que atraviesa las terrazas incas
+              por el lado izquierdo aguas abajo del río Vilcanota, continuando por un Camino Inca
+              con pontonería para aguas pluviales en ascenso hacia <strong>Waynaq’ente</strong>.
+              En la ruta se pasa por <strong>Tiendachayoq</strong> y <strong>Machuq’ente</strong>,
+              donde destacan caídas de agua, construcciones de cantería fina y un centro ceremonial.
+              El retorno se realiza por un sendero menos empinado que cruza caídas de agua por la
+              parte media del cerro.
+            </p>
+          </div>
+
           <div class="gallery">
             <figure class="photo-slot">
               <img src="assets/rutas/ruta-d/andenes-waynaqente.jpg" alt="Andenes de soporte del Complejo de Waynaq'ente" loading="lazy" />
@@ -155,7 +253,7 @@
               <figcaption>Centro ceremonial de Waynaq’ente.</figcaption>
             </figure>
             <figure class="photo-slot">
-              <img src="assets/rutas/ruta-d/vertiente-lateral-waynaqente.jpg" alt="Vertiente lateral de Waynaq'ente con andenes de soporte" loading="lazy" />
+              <img src="assets/rutas/ruta-d/vertiente-lateral-waynaqente.jpg" alt="Vertiente lateral de Waynaq'ente con andenes laterales de soporte" loading="lazy" />
               <figcaption>Vertiente lateral de Waynaq’ente, con andenes laterales de soporte.</figcaption>
             </figure>
           </div>
@@ -163,20 +261,86 @@
       </div>
     </section>
 
-    <section id="recomendaciones" class="section notes">
-      <h2>Recomendaciones para tu primera visita</h2>
-      <ul>
-        <li>Respeta las estructuras arqueológicas y mantente siempre en los senderos habilitados.</li>
-        <li>Usa calzado de caminata con buen agarre, agua suficiente, bloqueador solar y ropa ligera por capas.</li>
-        <li>Coordina en recepción tu horario de salida según la duración de la ruta elegida.</li>
-      </ul>
+    <!-- Apartado 3: Recomendaciones -->
+    <section id="consejos" class="section">
+      <div class="notes-card">
+        <h2>Recomendaciones para tu primera visita</h2>
+        <ul>
+          <li><strong>Acceso exclusivo y conservación:</strong> estos complejos arqueológicos reciben muy pocos visitantes; mantente siempre en los senderos y no te subas a los muros incas.</li>
+          <li><strong>Equipamiento sugerido:</strong> zapatillas o botas de trekking con buen agarre, agua suficiente, bloqueador solar, gorro y casaca impermeable ligera.</li>
+          <li><strong>Planificación:</strong> las rutas A y B son ideales para una mañana o tarde relajada; para las rutas C y D conviene salir temprano. Consulta en recepción antes de iniciar.</li>
+        </ul>
+      </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container">
       <p><strong>QENTE BASECAMP</strong> — Adventure Lodging & Tours</p>
+      <p class="footer-sub">Casa Hacienda Q’ente · Guía digital para huéspedes</p>
     </div>
   </footer>
+
+  <!-- Visor de imágenes al hacer clic -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Cerrar imagen">×</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab');
+    const routeCards = document.querySelectorAll('.route-card');
+
+    function filterRoutes(target) {
+      tabs.forEach(t => {
+        const isActive = t.dataset.filter === target;
+        t.classList.toggle('active', isActive);
+        t.setAttribute('aria-selected', isActive);
+      });
+
+      routeCards.forEach(card => {
+        const show = target === 'all' || card.dataset.route === target;
+        card.style.display = show ? 'block' : 'none';
+      });
+    }
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => filterRoutes(tab.dataset.filter));
+    });
+
+    document.querySelectorAll('.summary-card').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const routeId = btn.dataset.jump;
+        filterRoutes(routeId);
+        document.getElementById('rutas').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Lightbox para ver fotos en grande
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    document.querySelectorAll('.photo-slot img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = img.nextElementSibling ? img.nextElementSibling.textContent : img.alt;
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
+    }
+
+    document.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+  </script>
 </body>
 </html>
