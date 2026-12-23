@@ -10,6 +10,95 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script>
+    const SUPABASE_URL = 'https://gcncebcupgenupmtdvdx.supabase.co/rest/v1/';
+    const SUPABASE_KEY = 'sb_publishable_w9MAtXbn5z4rhXWfElPQKg_Ur_AaVIu';
+    const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+    const reviewForm = document.getElementById('reviewForm');
+    const reviewsList = document.getElementById('reviewsList');
+    const revStatus = document.getElementById('revStatus');
+    const revBtn = document.getElementById('revBtn');
+
+    async function cargarResenas() {
+      const { data, error } = await supabaseClient
+        .from('resenas')
+        .select('nombre, ruta, calificacion, comentario, creado_en')
+        .order('creado_en', { ascending: false });
+
+      reviewsList.innerHTML = '';
+
+      if (error) {
+        reviewsList.innerHTML = '<p class="reviews-empty">No se pudieron cargar las reseñas en este momento.</p>';
+        return;
+      }
+
+      if (!data || data.length === 0) {
+        reviewsList.innerHTML = '<p class="reviews-empty">Aún no hay reseñas publicadas. ¡Sé el primero en compartir tu experiencia!</p>';
+        return;
+      }
+
+      data.forEach(item => {
+        const card = document.createElement('article');
+        card.className = 'review-card';
+
+        const header = document.createElement('div');
+        header.className = 'review-head';
+
+        const author = document.createElement('strong');
+        author.textContent = item.nombre;
+
+        const stars = document.createElement('span');
+        stars.className = 'review-stars';
+        stars.textContent = '★'.repeat(item.calificacion) + '☆'.repeat(5 - item.calificacion);
+
+        header.append(author, stars);
+
+        const routeTag = document.createElement('span');
+        routeTag.className = 'tag';
+        routeTag.textContent = item.ruta;
+
+        const comment = document.createElement('p');
+        comment.className = 'review-text';
+        comment.textContent = item.comentario;
+
+        const date = document.createElement('small');
+        date.className = 'review-date';
+        date.textContent = new Date(item.creado_en).toLocaleDateString('es-PE', {
+          year: 'numeric', month: 'short', day: 'numeric'
+        });
+
+        card.append(header, routeTag, comment, date);
+        reviewsList.appendChild(card);
+      });
+    }
+
+    reviewForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      revBtn.disabled = true;
+      revStatus.textContent = 'Enviando reseña...';
+
+      const nuevaResena = {
+        nombre: document.getElementById('revNombre').value.trim(),
+        ruta: document.getElementById('revRuta').value,
+        calificacion: Number(document.getElementById('revCalificacion').value),
+        comentario: document.getElementById('revComentario').value.trim()
+      };
+
+      const { error } = await supabaseClient.from('resenas').insert([nuevaResena]);
+
+      if (error) {
+        revStatus.textContent = 'Hubo un problema al enviar tu reseña. Inténtalo de nuevo.';
+      } else {
+        revStatus.textContent = '¡Gracias! Tu reseña fue enviada y se publicará tras revisión.';
+        reviewForm.reset();
+      }
+      revBtn.disabled = false;
+    });
+
+    cargarResenas();
+  </script>
 <body>
   <!-- Navegación superior responsive -->
   <header class="topbar">
@@ -76,7 +165,55 @@
       </div>
     </div>
   </section>
+<!-- APARTADO 6: RESEÑAS DE VISITANTES -->
+    <section id="resenas" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">06 · Experiencias</span>
+          <h2>Reseñas de nuestros visitantes</h2>
+          <p>Comparte cómo fue tu estadía o la caminata que realizaste desde la Casa Hacienda Q’ente.</p>
+        </div>
 
+        <div class="reviews-layout">
+          <!-- Formulario -->
+          <form id="reviewForm" class="panel review-form">
+            <h3>Deja tu reseña</h3>
+
+            <label for="revNombre">Tu nombre</label>
+            <input type="text" id="revNombre" required maxlength="60" placeholder="Ej. Camila R." />
+
+            <label for="revRuta">Ruta o experiencia</label>
+            <select id="revRuta" required>
+              <option value="Ruta A · Q’entemayo">Ruta A · Q’entemayo</option>
+              <option value="Ruta B · Torontoy">Ruta B · Torontoy</option>
+              <option value="Ruta C · Patallaqta">Ruta C · Patallaqta</option>
+              <option value="Ruta D · Waynaq’ente">Ruta D · Waynaq’ente</option>
+              <option value="Estadía en Qente Basecamp">Estadía en Qente Basecamp</option>
+            </select>
+
+            <label for="revCalificacion">Calificación</label>
+            <select id="revCalificacion" required>
+              <option value="5">★★★★★ (5/5) Excelente</option>
+              <option value="4">★★★★☆ (4/5) Muy buena</option>
+              <option value="3">★★★☆☆ (3/5) Buena</option>
+              <option value="2">★★☆☆☆ (2/5) Regular</option>
+              <option value="1">★☆☆☆☆ (1/5) Por mejorar</option>
+            </select>
+
+            <label for="revComentario">Tu comentario</label>
+            <textarea id="revComentario" rows="4" required maxlength="500" placeholder="¿Qué fue lo que más te gustó?"></textarea>
+
+            <button type="submit" id="revBtn" class="btn btn-primary btn-block">Enviar reseña</button>
+            <p id="revStatus" class="form-status" aria-live="polite"></p>
+          </form>
+
+          <!-- Lista de reseñas aprobadas -->
+          <div id="reviewsList" class="reviews-list">
+            <p class="reviews-empty">Cargando reseñas...</p>
+          </div>
+        </div>
+      </div>
+    </section>
   <main>
     <!-- APARTADO 1: UBICACIÓN Y ACCESIBILIDAD -->
     <section id="ubicacion" class="section">
