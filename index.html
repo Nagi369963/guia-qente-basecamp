@@ -34,7 +34,14 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- ===================== NAVBAR FIJA (STICKY / TRANSPARENTE A SÓLIDA) ===================== -->
+  <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Barra sutil de progreso de lectura -->
+  <div class="reading-progress" aria-hidden="true">
+    <div class="reading-progress-bar" id="readingProgress"></div>
+  </div>
+
+  <!-- ===================== NAVBAR FIJA ===================== -->
   <header class="navbar" id="navbar">
     <div class="container navbar-inner">
       <a href="#inicio" class="brand" aria-label="Inicio Qente Basecamp">
@@ -50,9 +57,9 @@
         <a href="#rutas" class="nav-link">Caminatas</a>
         <a href="#ubicacion" class="nav-link">Cómo llegar</a>
         <a href="#naturaleza" class="nav-link">Naturaleza</a>
-        <a href="#basecamp" class="nav-link">Basecamp</a>
+        <a href="#basecamp" class="nav-link">La Hacienda</a>
         <a href="#resenas" class="nav-link">Reseñas</a>
-        <a href="#consejos" class="btn-nav-cta">Planifica tu visita</a>
+        <a href="#consejos" class="btn-nav-cta">Prepara tu mochila</a>
       </nav>
 
       <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="navMenu">
@@ -71,27 +78,28 @@
     <div class="container hero-content">
       <div class="hero-eyebrow reveal">
         <span class="dot"></span>
-        Km 88 · Santuario Histórico de Machu Picchu, Cusco
+        Km 88 · Casa Hacienda Q’ente · Santuario Histórico de Machu Picchu
       </div>
 
       <h1 class="hero-title reveal">
-        Despierta en el corazón vivo del <em>Camino Inca</em>
+        Despierta donde el <em>Camino Inca</em> todavía respira en silencio
       </h1>
 
       <p class="hero-subtitle reveal">
-        Desde la Casa Hacienda Q’ente accede a cuatro complejos arqueológicos poco visitados,
-        bosques de orquídeas y una operación diseñada en armonía con el santuario.
+        Bienvenidos a casa. Desde la Casa Hacienda Q’ente salen cuatro senderos hacia complejos
+        arqueológicos muy poco visitados, bosques de orquídeas y cascadas de montaña, lejos del
+        apurado paso turístico.
       </p>
 
       <div class="hero-actions reveal">
-        <a href="#rutas" class="btn btn-light">Descubrir las 4 caminatas</a>
+        <a href="#rutas" class="btn btn-light">Explorar los 4 senderos</a>
         <a href="#ubicacion" class="btn btn-glass">Cómo llegar al Km 88</a>
       </div>
 
-      <div class="hero-metrics reveal" aria-label="Cifras clave del sector Q’ente">
+      <div class="hero-metrics reveal" aria-label="Datos esenciales del sector Q’ente">
         <div class="metric-box">
-          <strong>4 rutas exclusivas</strong>
-          <span>Senderos incas de baja afluencia</span>
+          <strong>4 rutas directas</strong>
+          <span>Recintos incas casi en soledad</span>
         </div>
         <div class="metric-box">
           <strong>14.5 °C</strong>
@@ -99,95 +107,133 @@
         </div>
         <div class="metric-box">
           <strong>372 especies</strong>
-          <span>De aves en el santuario</span>
+          <span>De aves en nuestros bosques</span>
         </div>
         <div class="metric-box">
-          <strong>100% sostenible</strong>
+          <strong>Energía limpia</strong>
           <span>Hidroeléctrica propia y agua UV</span>
         </div>
       </div>
     </div>
 
-    <a href="#experiencia" class="scroll-cue" aria-label="Desplazarse hacia abajo">
-      <span>Explorar</span>
+    <a href="#experiencia" class="scroll-cue" aria-label="Desplazarse hacia el contenido">
+      <span>Descubrir</span>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
     </a>
   </section>
 
-  <main>
-    <!-- ===================== PILARES / PROPUESTA DE VALOR ===================== -->
-    <section id="experiencia" class="section pillars-section">
+  <main id="contenido">
+    <!-- ===================== ESENCIA (RITMO EDITORIAL CON LÍNEAS) ===================== -->
+    <section id="experiencia" class="section">
       <div class="container">
-        <div class="section-header centered reveal">
-          <span class="kicker">La experiencia Q’ente</span>
-          <h2>Un refugio auténtico lejos de las multitudes</h2>
+        <div class="editorial-intro reveal">
+          <div>
+            <span class="kicker">La vida en Q’ente</span>
+            <h2>Una casa de montaña pensada para caminar <em>sin prisas</em></h2>
+          </div>
           <p>
-            Combinamos historia viva, naturaleza intacta y logística pensada para que disfrutes
-            cada sendero a tu propio ritmo desde la Casa Hacienda.
+            Aquí el día empieza con el rumor del Vilcanota y la neblina levantándose sobre los
+            andenes. No hace falta tomar transporte cada mañana: todos los senderos arrancan frente a
+            nuestra puerta y te devuelven a la mesa caliente del comedor.
           </p>
         </div>
 
-        <div class="pillars-grid">
-          <article class="pillar-card reveal">
-            <div class="pillar-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>
-            </div>
-            <h3>Patrimonio casi exclusivo</h3>
+        <div class="pillars-strip reveal">
+          <article class="pillar-item">
+            <span class="pillar-index">01</span>
+            <h3>Recintos incas en calma</h3>
             <p>
-              Todos los complejos arqueológicos de nuestra red reciben muy pocos visitantes y se
-              encuentran a corta distancia de la Casa Hacienda.
+              Todos los complejos arqueológicos alrededor de la Hacienda reciben muy pocos viajeros y
+              son casi de uso exclusivo, con accesos cercanos y bien conservados.
             </p>
           </article>
 
-          <article class="pillar-card reveal">
-            <div class="pillar-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
-            </div>
-            <h3>Santuario de biodiversidad</h3>
+          <article class="pillar-item">
+            <span class="pillar-index">02</span>
+            <h3>Valle vivo entre dos mundos</h3>
             <p>
-              Bosques húmedos de montaña y páramos altoandinos entre los 2,300 y 4,400 m s. n. m.,
-              hogar de orquídeas nativas, osos de anteojos y gallitos de las rocas.
+              Entre los 2,300 y 4,400 m s. n. m. conviven bosques húmedos con orquídeas nativas,
+              pajonales de puna, osos de anteojos y gallitos de las rocas.
             </p>
           </article>
 
-          <article class="pillar-card reveal">
-            <div class="pillar-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <h3>Operación de bajo impacto</h3>
+          <article class="pillar-item">
+            <span class="pillar-index">03</span>
+            <h3>Cuidado real del Santuario</h3>
             <p>
-              Mini central hidroeléctrica, agua filtrada y tratada con luz UV, gestión clasificada
-              de residuos y monitoreo de capacidad de carga.
+              Generamos nuestra propia energía con una mini central hidroeléctrica, purificamos el
+              agua del arroyo Cusichaca con luz UV y separamos cada residuo.
             </p>
           </article>
 
-          <article class="pillar-card reveal">
-            <div class="pillar-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-            </div>
-            <h3>Salidas a tu medida</h3>
+          <article class="pillar-item">
+            <span class="pillar-index">04</span>
+            <h3>Tu paso marca el itinerario</h3>
             <p>
-              Desde caminatas suaves de 2 horas hasta travesías arqueológicas de jornada completa,
-              todas iniciando y retornando cómodamente al campamento base.
+              Desde un paseo sereno de 2 horas entre orquídeas hasta un ascenso exigente hacia
+              cascadas y cantería fina: eliges la ruta que mejor calce con tu energía del día.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ===================== TARJETAS VISUALES + DETALLE DE CAMINATAS ===================== -->
-    <section id="rutas" class="section section-alt">
+    <!-- ===================== RUTAS: ASISTENTE + TARJETAS + FICHAS ===================== -->
+    <section id="rutas" class="section topo-surface">
       <div class="container">
         <div class="section-header reveal">
-          <span class="kicker">Programa de actividades</span>
+          <span class="kicker">Nuestros senderos</span>
           <h2>Cuatro caminatas desde la Casa Hacienda Q’ente</h2>
           <p>
-            Elige tu ruta según el tiempo disponible y el nivel de exigencia. Pulsa
-            <strong>«Ver ruta y fotos»</strong> en cualquier tarjeta para explorar el recorrido completo y su galería.
+            Todas parten y regresan a la Hacienda. Si es tu primera vez aquí y no sabes por cuál
+            empezar, usa nuestro recomendador rápido o explora cada ficha con sus fotografías reales.
           </p>
         </div>
 
-        <!-- Tarjetas visuales estilo editorial (con foto y CTA "Ver más") -->
+        <!-- Mini asistente interactivo -->
+        <div class="route-advisor reveal" aria-label="Recomendador rápido de caminata">
+          <div class="advisor-controls">
+            <div class="advisor-head">
+              <span class="kicker">¿Cuál te conviene hoy?</span>
+              <h3>Cuéntanos cuánto tiempo y energía tienes</h3>
+            </div>
+
+            <div class="advisor-groups">
+              <div class="advisor-group">
+                <span class="advisor-label" id="timeLabel">Tiempo disponible</span>
+                <div class="choice-pills" role="group" aria-labelledby="timeLabel">
+                  <button type="button" class="choice-pill active" data-advisor-time="short" aria-pressed="true">~2 horas</button>
+                  <button type="button" class="choice-pill" data-advisor-time="medium" aria-pressed="false">3 a 4 horas</button>
+                  <button type="button" class="choice-pill" data-advisor-time="long" aria-pressed="false">4 a 5 horas</button>
+                </div>
+              </div>
+
+              <div class="advisor-group">
+                <span class="advisor-label" id="energyLabel">Ritmo que prefieres</span>
+                <div class="choice-pills" role="group" aria-labelledby="energyLabel">
+                  <button type="button" class="choice-pill active" data-advisor-energy="easy" aria-pressed="true">Paseo tranquilo</button>
+                  <button type="button" class="choice-pill" data-advisor-energy="moderate" aria-pressed="false">Caminata intermedia</button>
+                  <button type="button" class="choice-pill" data-advisor-energy="hard" aria-pressed="false">Ascenso y aventura</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="advisor-result" aria-live="polite">
+            <span class="advisor-rec-tag" id="advisorBadge">Recomendación · Ruta A</span>
+            <h4 id="advisorTitle">Camino de las Orquídeas y Q’entemayo</h4>
+            <p class="advisor-meta" id="advisorMeta">1 km · ~2 horas · Nivel fácil</p>
+            <p class="advisor-reason" id="advisorReason">
+              Perfecta para tu primera caminata: sales desde la Hacienda por el Camino de las
+              Orquídeas, visitas las terrazas y el trono de baño del Inca, y regresas sin prisas.
+            </p>
+            <button type="button" class="btn btn-dark advisor-cta" id="advisorJumpBtn" data-jump="ruta-a">
+              Ir a esta ruta y sus fotos →
+            </button>
+          </div>
+        </div>
+
+        <!-- Tarjetas visuales de portada de las 4 rutas -->
         <div class="route-cards-preview">
           <article class="preview-card reveal">
             <div class="preview-media">
@@ -227,7 +273,7 @@
             <div class="preview-body">
               <div class="preview-meta">6 km · ~4 horas</div>
               <h3>Patallaqta (Q’ente Marca) y Pulpitiyoq</h3>
-              <p>El poblado inca vinculado a los constructores de Machu Picchu, su centro ceremonial y acueductos.</p>
+              <p>El poblado inca vinculado a quienes construyeron Machu Picchu, su centro ceremonial y acueductos.</p>
               <button type="button" class="btn-link-arrow" data-jump="ruta-c">
                 Ver ruta y fotos <span aria-hidden="true">→</span>
               </button>
@@ -250,186 +296,255 @@
           </article>
         </div>
 
-        <!-- Barra de pestañas interactiva -->
+        <!-- Selector deslizable con scroll-snap en móvil -->
         <div class="showcase-header reveal" id="rutasDetalle">
           <div>
-            <h3>Detalle completo y galería fotográfica</h3>
-            <p>Filtra por sendero y toca cualquier fotografía para verla ampliada.</p>
+            <h3>Recorrido detallado y galería real</h3>
+            <p>Filtra por sendero y abre cualquier fotografía en pantalla completa para verla de cerca.</p>
           </div>
-          <div class="tabs" role="tablist" aria-label="Filtrar caminatas por ruta">
-            <button type="button" class="tab active" data-filter="all" role="tab" aria-selected="true">Todas (4)</button>
-            <button type="button" class="tab" data-filter="ruta-a" role="tab" aria-selected="false">Ruta A</button>
-            <button type="button" class="tab" data-filter="ruta-b" role="tab" aria-selected="false">Ruta B</button>
-            <button type="button" class="tab" data-filter="ruta-c" role="tab" aria-selected="false">Ruta C</button>
-            <button type="button" class="tab" data-filter="ruta-d" role="tab" aria-selected="false">Ruta D</button>
+          <div class="tabs-scroll">
+            <div class="tabs" role="tablist" aria-label="Filtrar caminatas por ruta">
+              <button type="button" class="tab active" data-filter="all" role="tab" aria-selected="true">Todas (4)</button>
+              <button type="button" class="tab" data-filter="ruta-a" role="tab" aria-selected="false">Ruta A · Q’entemayo</button>
+              <button type="button" class="tab" data-filter="ruta-b" role="tab" aria-selected="false">Ruta B · Torontoy</button>
+              <button type="button" class="tab" data-filter="ruta-c" role="tab" aria-selected="false">Ruta C · Patallaqta</button>
+              <button type="button" class="tab" data-filter="ruta-d" role="tab" aria-selected="false">Ruta D · Waynaq’ente</button>
+            </div>
           </div>
         </div>
 
-        <!-- Fichas detalladas con las 12 fotos -->
+        <!-- Fichas detalladas con las 12 fotos exactas -->
         <div class="routes-stack">
           <!-- RUTA A -->
-          <article id="ruta-a" class="route-detail-card reveal" data-route="ruta-a">
+          <article id="ruta-a" class="route-detail-card reveal" data-route="ruta-a" data-route-title="Ruta A · Camino de las Orquídeas y Q’entemayo">
             <div class="route-detail-head">
               <div>
-                <span class="route-tag">Ruta A · Recorrido introductorio</span>
+                <span class="route-tag">Ruta A · Ideal para el primer día</span>
                 <h4>Camino de las Orquídeas y Q’entemayo</h4>
               </div>
-              <div class="pills">
-                <span class="pill">Distancia: 1 km</span>
-                <span class="pill">Duración: ~2 horas</span>
-                <span class="pill level-easy">Nivel: Fácil</span>
+              <div class="route-head-actions">
+                <div class="pills">
+                  <span class="pill">Distancia: 1 km</span>
+                  <span class="pill">Duración: ~2 horas</span>
+                  <span class="pill level-easy">Nivel: Fácil</span>
+                </div>
+                <button type="button" class="btn-share-route" data-share-route="ruta-a" data-share-title="Ruta A · Q’entemayo (Qente Basecamp)">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                  <span>Compartir ruta</span>
+                </button>
               </div>
             </div>
+
             <p class="route-detail-desc">
-              Se parte desde la Casa Hacienda por la margen izquierda del río Urubamba siguiendo la
-              trocha denominada <strong>Camino de las Orquídeas</strong>. Tras recorrer 1 km se llega
-              al sector de <strong>Q’entemayo</strong>, donde destacan terrazas agrícolas recientemente
-              intervenidas y puestas en valor junto al <strong>trono de baño del Inca</strong>. El
-              recorrido continúa hasta el río Sapuchayoc (tramo del Camino Inca de piso de valle) y
-              retorna a la Casa Hacienda.
+              Salimos desde la Casa Hacienda bordeando la margen izquierda del río Urubamba por la
+              trocha conocida como <strong>Camino de las Orquídeas</strong>. Al cabo de 1 km llegamos
+              al sector de <strong>Q’entemayo</strong>, donde se aprecian terrazas agrícolas
+              recientemente intervenidas y puestas en valor junto al <strong>trono de baño del Inca</strong>.
+              El sendero continúa hasta el río Sapuchayoc (tramo del Camino Inca de piso de valle)
+              antes de emprender el regreso a la Hacienda.
             </p>
+
             <div class="gallery cols-2-gallery">
               <figure class="photo-slot">
-                <img src="assets/rutas/ruta-a/camino-inca-pampa-media-luna.jpg" alt="Sendero Camino Inca paralelo al sector Pampa de Media Luna" loading="lazy" />
+                <button type="button" class="photo-trigger" aria-label="Ampliar foto: Sendero Camino Inca paralelo a Pampa de Media Luna">
+                  <img src="assets/rutas/ruta-a/camino-inca-pampa-media-luna.jpg" alt="Sendero Camino Inca paralelo al sector Pampa de Media Luna" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">Ampliar</span>
+                </button>
                 <figcaption>Sendero Camino Inca, paralelo al sector denominado Pampa de Media Luna.</figcaption>
               </figure>
               <figure class="photo-slot">
-                <img src="assets/rutas/ruta-a/escalinatas-anden-superior.jpg" alt="Escalinatas de acceso a andén superior al costado del Camino Inca" loading="lazy" />
+                <button type="button" class="photo-trigger" aria-label="Ampliar foto: Escalinatas de acceso a andén superior junto al Camino Inca">
+                  <img src="assets/rutas/ruta-a/escalinatas-anden-superior.jpg" alt="Escalinatas de acceso a andén superior al costado del Camino Inca" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">Ampliar</span>
+                </button>
                 <figcaption>Escalinatas de acceso a andén superior al costado del Camino Inca, paralelo al sector Pampa de Media Luna.</figcaption>
               </figure>
             </div>
           </article>
 
           <!-- RUTA B -->
-          <article id="ruta-b" class="route-detail-card reveal" data-route="ruta-b">
+          <article id="ruta-b" class="route-detail-card reveal" data-route="ruta-b" data-route-title="Ruta B · Q’oriwayrachina y Torontoy">
             <div class="route-detail-head">
               <div>
-                <span class="route-tag">Ruta B · Arquitectura e historia</span>
+                <span class="route-tag">Ruta B · Piedra tallada y bosque</span>
                 <h4>Q’oriwayrachina y Complejo de Torontoy</h4>
               </div>
-              <div class="pills">
-                <span class="pill">Distancia: 3.5 km</span>
-                <span class="pill">Duración: ~3 horas*</span>
-                <span class="pill level-medium">Nivel: Moderada</span>
+              <div class="route-head-actions">
+                <div class="pills">
+                  <span class="pill">Distancia: 3.5 km</span>
+                  <span class="pill">Duración: ~3 horas*</span>
+                  <span class="pill level-medium">Nivel: Moderada</span>
+                </div>
+                <button type="button" class="btn-share-route" data-share-route="ruta-b" data-share-title="Ruta B · Q’oriwayrachina y Torontoy (Qente Basecamp)">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                  <span>Compartir ruta</span>
+                </button>
               </div>
             </div>
+
             <p class="route-detail-desc">
-              Se inicia en la Casa Hacienda en dirección al puente. Al cruzar el río, unos escalones
-              de piedra a la izquierda ascienden hacia <strong>Q’oriwayrachina</strong>. El sendero
-              continúa por la falda del cerro en la margen derecha del río, atravesando bosques hasta
-              el centro arqueológico de <strong>Torontoy</strong> (3.5 km en total), para luego retomar
-              el Camino Inca de regreso a la Casa Hacienda.
-              <span class="inline-note">*El tiempo estimado puede ampliarse según el ritmo del grupo y las paradas interpretativas en el complejo.</span>
+              Partimos de la Casa Hacienda rumbo al puente. Al cruzar el río, unos escalones de piedra
+              a la izquierda trepan hacia <strong>Q’oriwayrachina</strong>. Desde allí caminamos por la
+              falda del cerro en la margen derecha, entre bosque húmedo, hasta alcanzar el centro
+              arqueológico de <strong>Torontoy</strong> (3.5 km en total), para luego retomar el Camino
+              Inca de vuelta a la Casa Hacienda.
+              <span class="inline-note">*Si vas con cámara o te detienes a explorar el palacio con calma, calcula un poco más de tiempo.</span>
             </p>
+
             <div class="gallery">
               <figure class="photo-slot">
-                <img src="assets/rutas/ruta-b/escalinatas-qorihuayrachina.jpg" alt="Escalinatas de acceso enclavadas en roca viva hacia Q’oriwayrachina" loading="lazy" />
+                <button type="button" class="photo-trigger" aria-label="Ampliar foto: Escalinatas en roca viva hacia Q’oriwayrachina">
+                  <img src="assets/rutas/ruta-b/escalinatas-qorihuayrachina.jpg" alt="Escalinatas de acceso enclavadas en roca viva hacia Q’oriwayrachina" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">Ampliar</span>
+                </button>
                 <figcaption>Escalinatas de acceso enclavadas en roca viva hacia el complejo arqueológico de Q’oriwayrachina.</figcaption>
               </figure>
               <figure class="photo-slot">
-                <img src="assets/rutas/ruta-b/porton-torontoy.jpg" alt="Portón de entrada al complejo arqueológico de Torontoy" loading="lazy" />
+                <button type="button" class="photo-trigger" aria-label="Ampliar foto: Portón de entrada al complejo arqueológico de Torontoy">
+                  <img src="assets/rutas/ruta-b/porton-torontoy.jpg" alt="Portón de entrada al complejo arqueológico de Torontoy" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">Ampliar</span>
+                </button>
                 <figcaption>Portón de entrada al complejo arqueológico de Torontoy.</figcaption>
               </figure>
               <figure class="photo-slot">
-                <img src="assets/rutas/ruta-b/palacio-torontoy.jpg" alt="Palacio principal de Torontoy con salón de 52 ángulos" loading="lazy" />
-                <figcaption>Palacio principal de Torontoy, donde se aprecia parte del salón con 52 ángulos que sostiene su infraestructura.</figcaption>
+                <button type="button" class="photo-trigger" aria-label="Ampliar foto: Palacio principal de Torontoy con salón de 52 ángulos">
+                  <img src="assets/rutas/ruta-b/palacio-torontoy.jpg" alt="Palacio principal de Torontoy con salón de 52 ángulos" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">Ampliar</span>
+                </button>
+                <figcaption>Palacio principal de Torontoy, donde se observa parte del salón con 52 ángulos que sostiene su infraestructura.</figcaption>
               </figure>
             </div>
           </article>
 
           <!-- RUTA C -->
-          <article id="ruta-c" class="route-detail-card reveal" data-route="ruta-c">
+          <article id="ruta-c" class="route-detail-card reveal" data-route="ruta-c" data-route-title="Ruta C · Patallaqta (Q’ente Marca) y Pulpitiyoq">
             <div class="route-detail-head">
               <div>
-                <span class="route-tag">Ruta C · Ingeniería hidráulica inca</span>
+                <span class="route-tag">Ruta C · Ingeniería del agua inca</span>
                 <h4>Patallaqta (Q’ente Marca) y Pulpitiyoq</h4>
               </div>
-              <div class="pills">
-                <span class="pill">Distancia: 6 km</span>
-                <span class="pill">Duración: ~4 horas</span>
-                <span class="pill level-medium">Nivel: Moderada</span>
+              <div class="route-head-actions">
+                <div class="pills">
+                  <span class="pill">Distancia: 6 km</span>
+                  <span class="pill">Duración: ~4 horas</span>
+                  <span class="pill level-medium">Nivel: Moderada</span>
+                </div>
+                <button type="button" class="btn-share-route" data-share-route="ruta-c" data-share-title="Ruta C · Patallaqta y Pulpitiyoq (Qente Basecamp)">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                  <span>Compartir ruta</span>
+                </button>
               </div>
             </div>
+
             <p class="route-detail-desc">
-              Partiendo de la Casa Hacienda se avanza aguas arriba en dirección a la comunidad de
-              Huayllabamba (sector del río Vilcanota–Cusichaca) para visitar el poblado inca de
-              <strong>Patallaqta (Q’ente Marca)</strong>, asentamiento destinado a la población que
-              construyó Machu Picchu. El recorrido incluye el centro ceremonial de
-              <strong>Pulpitiyoq</strong>, tramos del acueducto inca con túneles y rompegradientes,
-              así como sectores cercanos como el observatorio de <strong>Wilccaraccay</strong> y el
-              canal inca aún en funcionamiento, retornando finalmente a la Casa Hacienda.
+              Subimos aguas arriba hacia la comunidad de Huayllabamba (sector Vilcanota–Cusichaca) para
+              recorrer el poblado inca de <strong>Patallaqta (Q’ente Marca)</strong>, el asentamiento
+              destinado a quienes construyeron Machu Picchu. En el camino se visita el centro ceremonial
+              de <strong>Pulpitiyoq</strong>, tramos del acueducto inca con túneles y rompegradientes,
+              además de puntos cercanos como el observatorio de <strong>Wilccaraccay</strong> y el canal
+              inca que sigue conduciendo agua hasta hoy, antes de regresar a la Casa Hacienda.
             </p>
+
             <div class="gallery cols-2-gallery">
               <figure class="photo-slot">
-                <img src="assets/rutas/ruta-c/patallaqta.jpg" alt="Vista panorámica del centro arqueológico de Patallaqta" loading="lazy" />
+                <button type="button" class="photo-trigger" aria-label="Ampliar foto: Centro arqueológico de Patallaqta">
+                  <img src="assets/rutas/ruta-c/patallaqta.jpg" alt="Vista panorámica del centro arqueológico de Patallaqta" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">Ampliar</span>
+                </button>
                 <figcaption>Centro arqueológico de Patallaqta (Q’ente Marca).</figcaption>
               </figure>
               <figure class="photo-slot">
-                <img src="assets/rutas/ruta-c/pulpitiyoq.jpg" alt="Centro ceremonial de Pulpitiyoq dentro de Patallaqta" loading="lazy" />
+                <button type="button" class="photo-trigger" aria-label="Ampliar foto: Centro ceremonial de Pulpitiyoq dentro de Patallaqta">
+                  <img src="assets/rutas/ruta-c/pulpitiyoq.jpg" alt="Centro ceremonial de Pulpitiyoq dentro de Patallaqta" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">Ampliar</span>
+                </button>
                 <figcaption>Centro ceremonial de Pulpitiyoq, dentro del Complejo Arqueológico de Patallaqta.</figcaption>
               </figure>
             </div>
           </article>
 
           <!-- RUTA D -->
-          <article id="ruta-d" class="route-detail-card reveal" data-route="ruta-d">
+          <article id="ruta-d" class="route-detail-card reveal" data-route="ruta-d" data-route-title="Ruta D · Waynaq’ente, Machuq’ente y Tiendachayoq">
             <div class="route-detail-head">
               <div>
-                <span class="route-tag">Ruta D · Aventura y alta montaña</span>
+                <span class="route-tag">Ruta D · Ascenso, cascadas y cantería fina</span>
                 <h4>Waynaq’ente, Machuq’ente y Tiendachayoq</h4>
               </div>
-              <div class="pills">
-                <span class="pill">Distancia: 5 km</span>
-                <span class="pill">Duración: 4 a 5 horas</span>
-                <span class="pill level-hard">Nivel: Exigente</span>
+              <div class="route-head-actions">
+                <div class="pills">
+                  <span class="pill">Distancia: 5 km</span>
+                  <span class="pill">Duración: 4 a 5 horas</span>
+                  <span class="pill level-hard">Nivel: Exigente</span>
+                </div>
+                <button type="button" class="btn-share-route" data-share-route="ruta-d" data-share-title="Ruta D · Waynaq’ente y Machuq’ente (Qente Basecamp)">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                  <span>Compartir ruta</span>
+                </button>
               </div>
             </div>
+
             <p class="route-detail-desc">
-              Saliendo de la Casa Hacienda se toma el camino que atraviesa las terrazas incas por el
-              lado izquierdo aguas abajo del río Vilcanota–Urubamba y se asciende por un Camino Inca
-              con pontonería para aguas pluviales. En el ascenso se atraviesa <strong>Tiendachayoq</strong>
-              hacia <strong>Waynaq’ente</strong> y <strong>Machuq’ente</strong>, donde destacan caídas
-              de agua, construcciones de cantería fina y un centro ceremonial. El retorno sigue otro
-              sendero menos empinado que cruza caídas de agua por la parte media del cerro.
+              Tomamos el sendero que cruza las terrazas incas por la margen izquierda aguas abajo del
+              río Vilcanota–Urubamba y ascendemos por un Camino Inca equipado con pontonería para aguas
+              pluviales. En la subida se pasa por <strong>Tiendachayoq</strong> hacia
+              <strong>Waynaq’ente</strong> y <strong>Machuq’ente</strong>, donde esperan caídas de agua,
+              muros de cantería fina y un centro ceremonial. La bajada se hace por una senda más suave
+              que cruza cascadas a media ladera del cerro.
             </p>
+
             <div class="gallery">
               <figure class="photo-slot">
-                <img src="assets/rutas/ruta-d/andenes-waynaqente.jpg" alt="Andenes de soporte del Complejo de Waynaq’ente" loading="lazy" />
+                <button type="button" class="photo-trigger" aria-label="Ampliar foto: Andenes de soporte del Complejo de Waynaq’ente">
+                  <img src="assets/rutas/ruta-d/andenes-waynaqente.jpg" alt="Andenes de soporte del Complejo de Waynaq’ente" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">Ampliar</span>
+                </button>
                 <figcaption>Andenes de soporte del Complejo Arqueológico de Waynaq’ente.</figcaption>
               </figure>
               <figure class="photo-slot">
-                <img src="assets/rutas/ruta-d/caida-agua-waynaqente.jpg" alt="Caída de agua en el sector de Waynaq’ente" loading="lazy" />
+                <button type="button" class="photo-trigger" aria-label="Ampliar foto: Caída de agua en el sector de Waynaq’ente">
+                  <img src="assets/rutas/ruta-d/caida-agua-waynaqente.jpg" alt="Caída de agua en el sector de Waynaq’ente" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">Ampliar</span>
+                </button>
                 <figcaption>Caída de agua en el sector de Waynaq’ente.</figcaption>
               </figure>
               <figure class="photo-slot">
-                <img src="assets/rutas/ruta-d/porton-waynaqente.jpg" alt="Portón principal de ingreso al Complejo Arqueológico de Waynaq’ente" loading="lazy" />
+                <button type="button" class="photo-trigger" aria-label="Ampliar foto: Portón principal de ingreso a Waynaq’ente">
+                  <img src="assets/rutas/ruta-d/porton-waynaqente.jpg" alt="Portón principal de ingreso al Complejo Arqueológico de Waynaq’ente" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">Ampliar</span>
+                </button>
                 <figcaption>Portón principal de ingreso al Complejo Arqueológico de Waynaq’ente.</figcaption>
               </figure>
               <figure class="photo-slot">
-                <img src="assets/rutas/ruta-d/centro-ceremonial-waynaqente.jpg" alt="Centro ceremonial de Waynaq’ente" loading="lazy" />
+                <button type="button" class="photo-trigger" aria-label="Ampliar foto: Centro ceremonial de Waynaq’ente">
+                  <img src="assets/rutas/ruta-d/centro-ceremonial-waynaqente.jpg" alt="Centro ceremonial de Waynaq’ente" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">Ampliar</span>
+                </button>
                 <figcaption>Centro ceremonial de Waynaq’ente.</figcaption>
               </figure>
               <figure class="photo-slot">
-                <img src="assets/rutas/ruta-d/vertiente-lateral-waynaqente.jpg" alt="Vertiente lateral de Waynaq’ente con andenes de soporte" loading="lazy" />
+                <button type="button" class="photo-trigger" aria-label="Ampliar foto: Vertiente lateral de Waynaq’ente con andenes de soporte">
+                  <img src="assets/rutas/ruta-d/vertiente-lateral-waynaqente.jpg" alt="Vertiente lateral de Waynaq’ente con andenes de soporte" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">Ampliar</span>
+                </button>
                 <figcaption>Vertiente lateral de Waynaq’ente, con andenes laterales de soporte.</figcaption>
               </figure>
             </div>
           </article>
         </div>
 
-        <!-- Accesos y travesías extendidas -->
+        <!-- Rutas largas / de acceso con coordinación previa -->
         <div class="extended-band reveal">
           <div class="extended-head">
-            <span class="kicker">Travesías complementarias</span>
-            <h3>Conexiones de ingreso y rutas extendidas (previa coordinación)</h3>
+            <span class="kicker">Para ir un poco más lejos</span>
+            <h3>Accesos a pie y travesías de más de un día (con coordinación previa)</h3>
           </div>
           <div class="cards-grid cols-2">
             <article class="soft-card">
-              <span class="tag">Ingreso / Salida · 6 km · ~4 horas</span>
+              <span class="tag">Ingreso o salida · 6 km · ~4 horas</span>
               <h4>Sendero Km 82 – Casa Hacienda Q’ente</h4>
               <p>
-                Tramo pedestre por la margen derecha del río Urubamba aguas abajo, compartido con el
-                inicio del Camino Inca. Permite apreciar en ruta los sitios arqueológicos de
+                Camino a pie por la margen derecha del río Urubamba aguas abajo, compartido con el
+                arranque del Camino Inca. En el trayecto se divisan los sitios arqueológicos de
                 <strong>Salapunku, Q’anabamba, Wayraqpunku, Pinchauniyoq y Q’oriwayrachina</strong>.
               </p>
             </article>
@@ -437,10 +552,10 @@
               <span class="tag">Travesía · 20 km · 12 h (2 días)</span>
               <h4>Extensión Camino de las Orquídeas – Paqaymayu – Machu Picchu</h4>
               <p>
-                Avanza 8 km desde Q’ente hacia <strong>Paqaymayu</strong> (pernocte) y al día siguiente
-                conecta por Camino Inca hasta el <strong>Km 104, Wiñaywayna y Machu Picchu</strong>.
-                Requiere logística previa, permisos y personal de apoyo (también adaptable como
-                excursión parcial de un día).
+                Avanza 8 km desde Q’ente hasta <strong>Paqaymayu</strong> (noche en ruta) y al día
+                siguiente enlaza por Camino Inca hacia el <strong>Km 104, Wiñaywayna y Machu Picchu</strong>.
+                Requiere permisos, logística y equipo de apoyo (también puede hacerse como ida y vuelta
+                parcial en un solo día).
               </p>
             </article>
           </div>
@@ -448,36 +563,36 @@
       </div>
     </section>
 
-    <!-- ===================== SECCIÓN ALTERNADA 1: UBICACIÓN Y ACCESO ===================== -->
+    <!-- ===================== UBICACIÓN Y CÓMO LLEGAR ===================== -->
     <section id="ubicacion" class="section">
       <div class="container">
         <div class="split-feature reveal">
-          <div class="split-media">
-            <img src="assets/rutas/ruta-b/porton-torontoy.jpg" alt="Entorno de piedra inca y vegetación del sector Q’ente" loading="lazy" />
+          <div class="split-media media-portrait media-location">
+            <img src="assets/rutas/ruta-b/porton-torontoy.jpg" alt="Arquitectura inca y bosque verde en el sector Q’ente" loading="lazy" />
             <div class="media-caption-float">
               <strong>Km 88 · Q’oriwayrachina</strong>
-              <span>Distrito de Machu Picchu, Urubamba, Cusco</span>
+              <span>Distrito de Machu Picchu, Urubamba · Cusco</span>
             </div>
           </div>
 
           <div class="split-content">
-            <span class="kicker">Ubicación y accesibilidad</span>
-            <h2>Cómo llegar a la Casa Hacienda Q’ente</h2>
+            <span class="kicker">Cómo encontrarnos</span>
+            <h2>Llegar a la Casa Hacienda Q’ente es parte del viaje</h2>
             <p class="lead-paragraph">
-              Estamos dentro de los límites del Santuario Histórico de Machu Picchu, a la altura del
-              <strong>Km 88</strong> de la vía férrea. Puedes combinar tren, carretera y caminata según
-              tu itinerario.
+              Estamos dentro del Santuario Histórico de Machu Picchu, a la altura del
+              <strong>Km 88</strong> de la vía férrea. Según cómo organices tu viaje por el Valle
+              Sagrado, puedes llegar en tren, combinando carretera o caminando junto al río.
             </p>
 
             <div class="access-list">
               <div class="access-item">
                 <span class="access-num">01</span>
                 <div>
-                  <h3>Vía férrea</h3>
+                  <h3>En tren directo</h3>
                   <p>
-                    Tren directo desde la estación de <strong>San Pedro (Cusco)</strong>, estaciones del
-                    Valle Sagrado o desde <strong>Aguas Calientes</strong> hasta el paradero de
-                    <strong>Q’oriwayrachina (Km 88)</strong>.
+                    Aborda desde la estación de <strong>San Pedro (Cusco)</strong>, estaciones
+                    intermedias del Valle Sagrado o desde <strong>Aguas Calientes</strong>, y baja en el
+                    paradero de <strong>Q’oriwayrachina (Km 88)</strong>.
                   </p>
                 </div>
               </div>
@@ -485,11 +600,11 @@
               <div class="access-item">
                 <span class="access-num">02</span>
                 <div>
-                  <h3>Vía asfaltada y combinada</h3>
+                  <h3>Por el Valle Sagrado hasta Ollantaytambo</h3>
                   <p>
-                    Desde Cusco hasta <strong>Ollantaytambo (66 km)</strong> por el Valle Sagrado.
-                    Desde allí puedes continuar en tren al Km 88 o por vía afirmada al <strong>Km 82</strong>
-                    para seguir caminando.
+                    Recorre <strong>66 km</strong> por carretera desde Cusco hasta
+                    <strong>Ollantaytambo</strong>. Desde allí puedes tomar el tren al Km 88 o seguir
+                    por camino afirmado hasta el <strong>Km 82</strong> para entrar a pie.
                   </p>
                 </div>
               </div>
@@ -497,69 +612,83 @@
               <div class="access-item">
                 <span class="access-num">03</span>
                 <div>
-                  <h3>Vía pedestre</h3>
+                  <h3>Caminando hasta la Hacienda</h3>
                   <p>
-                    Desde el <strong>Km 82</strong> se cruza el río Urubamba por un puente colgante y se
-                    caminan <strong>6 km</strong> de senderos ondulantes hasta Q’ente. También conecta
-                    desde el <strong>Km 104</strong> o el Valle de Cusichaca (Pampaccahua o Keska).
+                    Desde el <strong>Km 82</strong> cruzas el río Urubamba por un puente colgante y
+                    caminas <strong>6 km</strong> de senderos ondulantes hasta Q’ente. También hay
+                    conexión desde el <strong>Km 104</strong> o por el Valle de Cusichaca (quebradas
+                    Pampaccahua o Keska).
                   </p>
                 </div>
               </div>
             </div>
 
             <div class="highlight-note">
-              <strong>Logística de equipaje sin esfuerzo:</strong> si llegas a pie, tu equipaje puede
-              despacharse por tren hasta Q’oriwayrachina, donde nuestro equipo lo recoge y traslada
-              hacia la hacienda mediante nuestra oroya de carga.
+              <strong>Tu equipaje viaja ligero:</strong> si eliges venir caminando, podemos coordinar el
+              envío de tus maletas en tren hasta el paradero de Q’oriwayrachina, donde nuestro equipo
+              las recibe y sube a la Hacienda en nuestra oroya de carga.
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===================== SECCIÓN ALTERNADA 2: NATURALEZA Y BIODIVERSIDAD ===================== -->
-    <section id="naturaleza" class="section section-alt">
+    <!-- ===================== NATURALEZA, TEMPORADAS Y BIODIVERSIDAD ===================== -->
+    <section id="naturaleza" class="section topo-surface">
       <div class="container">
         <div class="split-feature reverse reveal">
-          <div class="split-media">
-            <img src="assets/rutas/ruta-d/caida-agua-waynaqente.jpg" alt="Caída de agua rodeada de bosque húmedo en el sector Q’ente" loading="lazy" />
+          <div class="split-media media-landscape media-waterfall">
+            <img src="assets/rutas/ruta-d/caida-agua-waynaqente.jpg" alt="Caída de agua rodeada de bosque nublado en Q’ente" loading="lazy" />
             <div class="media-caption-float">
               <strong>2,300 – 4,400 m s. n. m.</strong>
-              <span>Ceja de selva, bosques nublados y puna</span>
+              <span>Ceja de selva, bosques nublados y puna alta</span>
             </div>
           </div>
 
           <div class="split-content">
-            <span class="kicker">Medio físico y biológico</span>
-            <h2>Un corredor vivo entre bosques nublados y alta montaña</h2>
+            <span class="kicker">Clima y naturaleza viva</span>
+            <h2>Dos estaciones marcadas en un corredor de <em>bosques nublados</em></h2>
             <p class="lead-paragraph">
-              El sector Q’ente presenta un clima templado y húmedo propio de la selva alta peruana
-              (<strong>1,400 mm</strong> de precipitación anual), con dos temporadas bien definidas y
-              pendientes pronunciadas que multiplican la vida silvestre.
+              Q’ente tiene el aire templado y húmedo de la selva alta cusqueña (<strong>14.5 °C</strong>
+              en promedio y <strong>1,400 mm</strong> de lluvia al año). Elige la época de tu viaje para
+              ver qué esperar del cielo y qué conviene empacar.
             </p>
 
-            <div class="climate-grid">
-              <div class="climate-chip">
-                <span>Estación seca</span>
-                <strong>Abril – Agosto</strong>
+            <!-- Conmutador interactivo de estación -->
+            <div class="season-switcher">
+              <div class="season-tabs" role="tablist" aria-label="Selector de temporada climática">
+                <button type="button" class="season-btn active" data-season="seca" role="tab" aria-selected="true">
+                  Estación seca <span>Abril – Agosto</span>
+                </button>
+                <button type="button" class="season-btn" data-season="lluvias" role="tab" aria-selected="false">
+                  Estación de lluvias <span>Septiembre – Marzo</span>
+                </button>
               </div>
-              <div class="climate-chip">
-                <span>Estación de lluvias</span>
-                <strong>Septiembre – Marzo</strong>
-              </div>
-              <div class="climate-chip">
-                <span>Máximas anuales</span>
-                <strong>19.4 °C – 21.9 °C</strong>
-              </div>
-              <div class="climate-chip">
-                <span>Mínimas anuales</span>
-                <strong>8 °C – 11 °C</strong>
+              <div class="season-panel" aria-live="polite">
+                <div class="season-stats">
+                  <div>
+                    <span>Temperatura de día</span>
+                    <strong id="seasonTemp">19.4 °C – 21.9 °C</strong>
+                  </div>
+                  <div>
+                    <span>Mínimas nocturnas</span>
+                    <strong id="seasonNight">8 °C – 11 °C</strong>
+                  </div>
+                </div>
+                <p id="seasonSummary">
+                  Cielos despejados, senderos más firmes y vistas limpias hacia los andenes y montañas.
+                  Las mañanas se calientan rápido, pero al caer la tarde el aire andino se enfría pronto.
+                </p>
+                <div class="season-pack">
+                  <strong>Qué conviene traer en esta época:</strong>
+                  <span id="seasonGear">Capas ligeras respirables, bloqueador solar, gorro de sol y un abrigo térmico o polar para la tarde-noche.</span>
+                </div>
               </div>
             </div>
 
             <!-- Barras animadas de Holdridge -->
             <div class="holdridge-box" id="holdridgeBox">
-              <h3>Zonas de vida (Clasificación de Holdridge)</h3>
+              <h3>Zonas de vida del sector Q’ente (Clasificación de Holdridge)</h3>
               <div class="bar-row">
                 <div class="bar-label">
                   <span>Bosque Húmedo Montano Bajo Subtropical</span>
@@ -592,9 +721,9 @@
           </div>
         </div>
 
-        <!-- 4 tarjetas de biodiversidad -->
-        <div class="bio-grid">
-          <article class="bio-card reveal">
+        <!-- Banda tipográfica de biodiversidad -->
+        <div class="bio-ledger reveal">
+          <article class="bio-entry">
             <span class="bio-number">~1,800</span>
             <h3>Especies de flora</h3>
             <p>
@@ -604,115 +733,120 @@
             </p>
           </article>
 
-          <article class="bio-card reveal">
+          <article class="bio-entry">
             <span class="bio-number">372</span>
             <h3>Especies de aves</h3>
             <p>
-              Pertenecientes a 49 familias. Escenario privilegiado para avistar al <strong>gallito de
-              las rocas</strong>, cóndor andino, tucán y relojero.
+              Repartidas en 49 familias. Con un poco de silencio al amanecer es posible observar al
+              <strong>gallito de las rocas</strong>, cóndor andino, tucán y relojero.
             </p>
           </article>
 
-          <article class="bio-card reveal">
+          <article class="bio-entry">
             <span class="bio-number">47</span>
             <h3>Especies de mamíferos</h3>
             <p>
-              Marsupiales, murciélagos, roedores, herbívoros y carnívoros, destacando el emblemático
-              <strong>oso de anteojos</strong> y pequeños primates.
+              Marsupiales, murciélagos, roedores, herbívoros y carnívoros, con vecinos tan especiales
+              como el <strong>oso de anteojos</strong> y pequeños primates.
             </p>
           </article>
 
-          <article class="bio-card reveal">
+          <article class="bio-entry">
             <span class="bio-number">+115</span>
             <h3>Invertebrados y reptiles</h3>
             <p>
               Más de 115 especies de arácnidos, insectos y moluscos, lagartijas de altura
-              (<em>Liolaemus</em> hasta 4,250 m s. n. m.) y serpientes nativas como el jergón.
+              (<em>Liolaemus</em> hasta los 4,250 m s. n. m.) y serpientes nativas como el jergón.
             </p>
           </article>
         </div>
 
         <p class="section-footnote reveal">
           En los fondos de valle de los ríos Urubamba y Cusichaca (por debajo de los 3,800 m s. n. m.)
-          conviven áreas tradicionales de cultivo de maíz, papa, habas, arvejas y cebada.
+          siguen cultivándose de forma tradicional maíz, papa, habas, arvejas y cebada.
         </p>
       </div>
     </section>
 
-    <!-- ===================== SECCIÓN ALTERNADA 3: BASECAMP Y SOSTENIBILIDAD ===================== -->
+    <!-- ===================== LA HACIENDA / BASECAMP Y SOSTENIBILIDAD ===================== -->
     <section id="basecamp" class="section">
       <div class="container">
         <div class="split-feature reveal">
-          <div class="split-media">
-            <img src="assets/rutas/ruta-d/andenes-waynaqente.jpg" alt="Terrazas y entorno natural alrededor de la Casa Hacienda Q’ente" loading="lazy" />
+          <div class="split-media media-portrait media-terraces">
+            <img src="assets/rutas/ruta-d/andenes-waynaqente.jpg" alt="Andenes y entorno montañoso alrededor de la Casa Hacienda Q’ente" loading="lazy" />
             <div class="media-caption-float">
               <strong>Casa Hacienda Q’ente</strong>
-              <span>Base cómoda y operación de bajo impacto</span>
+              <span>Descanso, buena mesa y respeto por el Santuario</span>
             </div>
           </div>
 
           <div class="split-content">
-            <span class="kicker">Instalaciones y hospitalidad</span>
-            <h2>El Basecamp: descanso real después de cada jornada</h2>
+            <span class="kicker">Nuestra casa en el valle</span>
+            <h2>El Basecamp: llegar cansado de la ruta y sentirte cuidado</h2>
             <p class="lead-paragraph">
-              Diseñado para recibir a caminantes y exploradores con amplitud, buena mesa y servicios
-              confiables, respetando el equilibrio ecológico del Santuario Histórico.
+              La Casa Hacienda es nuestro punto de encuentro antes y después de cada caminata: espacios
+              amplios para acampar, un comedor resguardado mirando al jardín y todo lo necesario para
+              reponer fuerzas sin perturbar el entorno.
             </p>
 
             <div class="facility-grid">
               <div class="facility-item">
-                <h3>Áreas de campamento</h3>
-                <p><strong>4 espacios habilitados</strong> alrededor de la hacienda con capacidad para hasta <strong>50 carpas dobles</strong>.</p>
+                <h3>Zonas de campamento</h3>
+                <p><strong>4 espacios habilitados</strong> alrededor de la Hacienda con capacidad para hasta <strong>50 carpas dobles</strong>.</p>
               </div>
               <div class="facility-item">
                 <h3>Comedor y cocina</h3>
                 <p>Ambiente techado con vista al jardín interior para <strong>40 mesas</strong> y cocina totalmente equipada.</p>
               </div>
               <div class="facility-item">
-                <h3>Servicios higiénicos</h3>
+                <h3>Duchas y servicios</h3>
                 <p>Dos baterías sanitarias para campamentos, más <strong>3 duchas, 3 inodoros y 3 lavatorios</strong> en la Casa Hacienda.</p>
               </div>
               <div class="facility-item">
-                <h3>Oroya de transporte</h3>
-                <p>Sistema de doble cable anclado que conecta el paradero del tren con la parte trasera de la hacienda para carga.</p>
+                <h3>Oroya de carga</h3>
+                <p>Doble cable paralelo anclado entre las cercanías del paradero del tren y la parte trasera de la Hacienda para equipaje y suministros.</p>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Banda oscura de compromiso ambiental -->
+        <!-- Banda verde bosque de cuidado ambiental -->
         <div class="eco-banner reveal">
           <div class="eco-banner-head">
-            <span class="kicker kicker-light">Compromiso ambiental</span>
-            <h3>Operación responsable dentro del Santuario Histórico</h3>
+            <span class="kicker kicker-light">Cómo cuidamos este lugar</span>
+            <h3>Vivir dentro del Santuario Histórico es un privilegio que nos tomamos en serio</h3>
           </div>
           <div class="eco-grid">
             <article class="eco-card">
-              <h4>Agua potable en 5 etapas</h4>
+              <span class="eco-num">01</span>
+              <h4>Agua pura en 5 etapas</h4>
               <p>
-                Captada del arroyo Cusichaca y tratada con trampas de arena, filtros de grava en serie,
-                carbón activado y <strong>luz ultravioleta</strong>, conducida por redes de polietileno o polipropileno.
+                Captada del arroyo Cusichaca y filtrada con trampas de arena, filtros de grava en serie,
+                carbón activado y <strong>luz ultravioleta</strong>, conducida por tuberías de polietileno o polipropileno.
               </p>
             </article>
             <article class="eco-card">
-              <h4>Energía hidroeléctrica</h4>
+              <span class="eco-num">02</span>
+              <h4>Energía del propio río</h4>
               <p>
-                Una <strong>mini central hidroeléctrica</strong> abastece la iluminación, refrigeración,
-                equipos esenciales de cocina y el sistema UV de purificación de agua.
+                Una <strong>mini central hidroeléctrica</strong> alimenta la iluminación, refrigeración,
+                equipos esenciales de cocina y el sistema ultravioleta del agua.
               </p>
             </article>
             <article class="eco-card">
-              <h4>Aguas residuales controladas</h4>
+              <span class="eco-num">03</span>
+              <h4>Aguas servidas controladas</h4>
               <p>
-                Conducidas a <strong>3 pozos sépticos</strong> con mantenimiento continuo y filtración
-                por tubos percoladores, reforzados con trampa de grasa en cocina.
+                Conducidas a <strong>3 pozos sépticos</strong> con mantenimiento constante y filtración
+                por tubos percoladores, junto a una trampa de grasa en cocina.
               </p>
             </article>
             <article class="eco-card">
-              <h4>Residuos y capacidad de carga</h4>
+              <span class="eco-num">04</span>
+              <h4>Residuos y calma del valle</h4>
               <p>
-                Los orgánicos se procesan en sitio y los inorgánicos se clasifican y evacúan por tren.
-                Monitoreamos el aforo y los niveles de ruido para preservar la serenidad del valle.
+                Compostamos los residuos orgánicos en sitio y retiramos los inorgánicos clasificados en
+                tren. Cuidamos el número de visitantes y el silencio para que el bosque siga intacto.
               </p>
             </article>
           </div>
@@ -720,14 +854,14 @@
       </div>
     </section>
 
-    <!-- ===================== CARRUSEL DE RESEÑAS + FORMULARIO (SUPABASE) ===================== -->
+    <!-- ===================== RESEÑAS (SUPABASE + FILTRO + SKELETONS + CARRUSEL) ===================== -->
     <section id="resenas" class="section section-alt">
       <div class="container">
         <div class="reviews-top reveal">
           <div class="section-header" style="margin-bottom: 0;">
-            <span class="kicker">Voces de viajeros</span>
-            <h2>Experiencias en Qente Basecamp</h2>
-            <p>Lee las impresiones de quienes ya caminaron nuestros senderos o comparte tu propia reseña.</p>
+            <span class="kicker">Cuaderno de visitas</span>
+            <h2>Lo que cuentan quienes ya caminaron por aquí</h2>
+            <p>Lee experiencias reales por sendero o deja una nota para ayudar a los próximos viajeros.</p>
           </div>
 
           <div class="reviews-controls-wrap">
@@ -740,31 +874,58 @@
             </div>
 
             <div class="carousel-nav" aria-label="Controles del carrusel de reseñas">
-              <button type="button" class="circle-btn" id="revPrev" aria-label="Reseña anterior">←</button>
-              <button type="button" class="circle-btn" id="revNext" aria-label="Siguiente reseña">→</button>
+              <button type="button" class="circle-btn" id="revPrev" aria-label="Reseña anterior" disabled>←</button>
+              <button type="button" class="circle-btn" id="revNext" aria-label="Siguiente reseña" disabled>→</button>
             </div>
           </div>
         </div>
 
-        <!-- Carrusel horizontal interactivo -->
+        <!-- Filtros rápidos por ruta + indicador de posición -->
+        <div class="reviews-toolbar reveal">
+          <div class="reviews-filter-scroll">
+            <div class="reviews-filters" role="group" aria-label="Filtrar reseñas por ruta">
+              <button type="button" class="filter-chip active" data-review-filter="all" aria-pressed="true">Todas</button>
+              <button type="button" class="filter-chip" data-review-filter="Ruta A" aria-pressed="false">Ruta A</button>
+              <button type="button" class="filter-chip" data-review-filter="Ruta B" aria-pressed="false">Ruta B</button>
+              <button type="button" class="filter-chip" data-review-filter="Ruta C" aria-pressed="false">Ruta C</button>
+              <button type="button" class="filter-chip" data-review-filter="Ruta D" aria-pressed="false">Ruta D</button>
+              <button type="button" class="filter-chip" data-review-filter="Estadía" aria-pressed="false">Basecamp</button>
+            </div>
+          </div>
+          <span class="reviews-position" id="reviewsPosition" aria-live="polite"></span>
+        </div>
+
+        <!-- Carrusel con skeletons iniciales -->
         <div class="reviews-carousel-viewport reveal" id="reviewsCarousel">
           <div id="reviewsTrack" class="reviews-track" aria-live="polite">
-            <p class="reviews-empty">Cargando reseñas de nuestros visitantes...</p>
+            <div class="review-skeleton" aria-hidden="true">
+              <div class="skel-line skel-sm"></div>
+              <div class="skel-line skel-lg"></div>
+              <div class="skel-line skel-md"></div>
+              <div class="skel-line skel-xs"></div>
+            </div>
+            <div class="review-skeleton" aria-hidden="true">
+              <div class="skel-line skel-sm"></div>
+              <div class="skel-line skel-lg"></div>
+              <div class="skel-line skel-md"></div>
+              <div class="skel-line skel-xs"></div>
+            </div>
           </div>
         </div>
 
-        <!-- Panel desplegable / limpio para dejar nueva reseña -->
+        <!-- Formulario para dejar reseña -->
         <div class="review-form-wrapper reveal">
           <div class="review-form-intro">
-            <span class="kicker">Comparte tu recorrido</span>
-            <h3>¿Nos visitaste recientemente?</h3>
+            <span class="kicker">Deja tu huella</span>
+            <h3>¿Caminaste por Q’ente hace poco?</h3>
             <p>
-              Tu opinión ayuda a otros viajeros a elegir la mejor ruta y nos permite seguir cuidando
-              cada detalle de la Casa Hacienda y los senderos.
+              Cuéntanos qué sendero elegiste, qué rincón te sorprendió más o cómo te sentiste en la
+              Hacienda. Leemos cada nota con cariño antes de publicarla para mantener este espacio
+              auténtico y libre de spam.
             </p>
           </div>
 
-          <form id="reviewForm" class="review-form">
+          <form id="reviewForm" class="review-form" novalidate>
             <div class="form-row">
               <div class="field">
                 <label for="revNombre">Tu nombre</label>
@@ -784,25 +945,28 @@
             </div>
 
             <div class="field">
-              <label id="starLabel">Calificación</label>
-              <div class="star-picker" role="radiogroup" aria-labelledby="starLabel">
-                <button type="button" class="star-btn active" data-value="1" aria-label="1 estrella">★</button>
-                <button type="button" class="star-btn active" data-value="2" aria-label="2 estrellas">★</button>
-                <button type="button" class="star-btn active" data-value="3" aria-label="3 estrellas">★</button>
-                <button type="button" class="star-btn active" data-value="4" aria-label="4 estrellas">★</button>
-                <button type="button" class="star-btn active" data-value="5" aria-label="5 estrellas">★</button>
-                <span class="star-text" id="starText">5 / 5 · Excelente</span>
+              <label id="starLabel">¿Cómo calificarías tu experiencia?</label>
+              <div class="star-picker" id="starPicker" role="radiogroup" aria-labelledby="starLabel">
+                <button type="button" class="star-btn active" role="radio" aria-checked="false" tabindex="-1" data-value="1" aria-label="1 de 5 estrellas">★</button>
+                <button type="button" class="star-btn active" role="radio" aria-checked="false" tabindex="-1" data-value="2" aria-label="2 de 5 estrellas">★</button>
+                <button type="button" class="star-btn active" role="radio" aria-checked="false" tabindex="-1" data-value="3" aria-label="3 de 5 estrellas">★</button>
+                <button type="button" class="star-btn active" role="radio" aria-checked="false" tabindex="-1" data-value="4" aria-label="4 de 5 estrellas">★</button>
+                <button type="button" class="star-btn active" role="radio" aria-checked="true" tabindex="0" data-value="5" aria-label="5 de 5 estrellas">★</button>
+                <span class="star-text" id="starText">5 / 5 · Inolvidable</span>
               </div>
               <input type="hidden" id="revCalificacion" value="5" />
             </div>
 
             <div class="field">
-              <label for="revComentario">Tu comentario</label>
-              <textarea id="revComentario" rows="3" required maxlength="500" placeholder="Cuéntanos qué fue lo que más disfrutaste del paisaje, la ruta o la hospitalidad..."></textarea>
+              <div class="field-head">
+                <label for="revComentario">Tu comentario</label>
+                <span class="char-counter" id="charCounter" aria-live="polite">0 / 500</span>
+              </div>
+              <textarea id="revComentario" rows="3" required maxlength="500" placeholder="¿Qué paisaje, detalle del camino o consejo le darías a quien viene por primera vez?"></textarea>
             </div>
 
             <div class="form-footer">
-              <button type="submit" id="revBtn" class="btn btn-dark">Publicar reseña</button>
+              <button type="submit" id="revBtn" class="btn btn-dark">Enviar mi reseña</button>
               <p id="revStatus" class="form-status" aria-live="polite"></p>
             </div>
           </form>
@@ -810,51 +974,105 @@
       </div>
     </section>
 
-    <!-- ===================== CONSEJOS Y CTA FINAL ===================== -->
+    <!-- ===================== CONSEJOS + CHECKLIST INTERACTIVO (LOCALSTORAGE) ===================== -->
     <section id="consejos" class="section">
       <div class="container">
         <div class="tips-cta-grid reveal">
           <article class="tips-panel">
-            <span class="kicker">Guía práctica</span>
-            <h2>Recomendaciones para tu primera visita</h2>
-            <ul class="checklist">
+            <div class="tips-panel-head">
+              <div>
+                <span class="kicker">Antes de atarte las botas</span>
+                <h2>Prepara tu salida con calma</h2>
+                <p class="tips-sub">
+                  Marca lo que ya tienes listo: se guarda en este dispositivo para que puedas
+                  revisarlo incluso cuando no haya señal en el valle.
+                </p>
+              </div>
+              <div class="checklist-progress-wrap">
+                <span class="checklist-count" id="checklistCount">0 de 8 listos</span>
+                <button type="button" class="btn-text-reset" id="checklistReset">Limpiar lista</button>
+              </div>
+            </div>
+
+            <div class="checklist-bar" aria-hidden="true">
+              <div class="checklist-bar-fill" id="checklistBarFill"></div>
+            </div>
+
+            <ul class="interactive-checklist" id="prepChecklist">
               <li>
-                <strong>Equipamiento según temporada:</strong> calzado de trekking con buen agarre,
-                botella reutilizable, gorro y bloqueador solar. De <strong>septiembre a marzo</strong>
-                trae poncho o casaca impermeable; de <strong>abril a agosto</strong>, abrigo ligero para
-                las noches frescas (8 °C a 11 °C).
+                <label class="check-row">
+                  <input type="checkbox" data-check-id="calzado" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-copy"><strong>Calzado de trekking con buen agarre:</strong> las piedras incas y escalinatas en roca viva pueden ponerse resbalosas con el rocío.</span>
+                </label>
               </li>
               <li>
-                <strong>Cuidado del patrimonio arqueológico:</strong> los complejos del sector Q’ente
-                son muy poco visitados; mantente en los senderos señalizados y evita apoyarte o subir a
-                los muros incas.
+                <label class="check-row">
+                  <input type="checkbox" data-check-id="agua" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-copy"><strong>Botella reutilizable llena:</strong> recárgala antes de partir con nuestra agua purificada con luz UV.</span>
+                </label>
               </li>
               <li>
-                <strong>Respeto a la fauna silvestre:</strong> observa aves y flora a distancia prudente
-                y revisa dónde pisas o apoyas las manos en vegetación densa, ya que el hábitat alberga
-                especies silvestres como la serpiente jergón.
+                <label class="check-row">
+                  <input type="checkbox" data-check-id="impermeable" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-copy"><strong>Poncho o casaca impermeable:</strong> imprescindible de septiembre a marzo y muy útil todo el año en ceja de selva.</span>
+                </label>
               </li>
               <li>
-                <strong>Planificación horaria:</strong> las rutas A y B son ideales para media jornada;
-                para las rutas C y D recomendamos salir temprano por la mañana.
+                <label class="check-row">
+                  <input type="checkbox" data-check-id="abrigo" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-copy"><strong>Abrigo ligero para la tarde-noche:</strong> en estación seca (abril–agosto) las noches bajan a 8 °C – 11 °C.</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-row">
+                  <input type="checkbox" data-check-id="sol" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-copy"><strong>Bloqueador solar y gorro:</strong> el sol de montaña se siente fuerte incluso en días nublados.</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-row">
+                  <input type="checkbox" data-check-id="horarios" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-copy"><strong>Hora de salida acordada:</strong> las rutas A y B calzan perfecto en media jornada; para C y D conviene salir temprano por la mañana.</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-row">
+                  <input type="checkbox" data-check-id="muros" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-copy"><strong>Respeto a los muros incas:</strong> camina solo por los senderos trazados y no te apoyes ni subas a las estructuras arqueológicas.</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-row">
+                  <input type="checkbox" data-check-id="fauna" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-copy"><strong>Mirada atenta en vegetación densa:</strong> disfruta de las aves a distancia y fíjate dónde pisas o apoyas las manos, ya que el bosque alberga especies silvestres como la serpiente jergón.</span>
+                </label>
               </li>
             </ul>
           </article>
 
           <aside class="cta-card">
             <span class="cta-badge">Recepción · Casa Hacienda Q’ente</span>
-            <h3>¿Listo para elegir tu próxima caminata?</h3>
+            <h3>Conversemos antes de que salgas al sendero</h3>
             <p>
-              Acércate a recepción antes de salir para confirmar el clima del día, el horario ideal de
-              partida, disponibilidad de guías locales y el despacho de tu equipaje por vía férrea.
+              Pasa por recepción a saludarnos antes de partir: te contamos cómo amaneció el cielo en
+              las partes altas, te recomendamos la mejor hora según tu ruta y coordinamos guías
+              locales o el despacho de tu equipaje en tren.
             </p>
             <div class="cta-actions">
-              <a href="#rutas" class="btn btn-light btn-block">Explorar el mapa de rutas</a>
-              <a href="#ubicacion" class="btn btn-glass btn-block">Revisar vías de acceso</a>
+              <a href="#rutas" class="btn btn-light btn-block">Volver a las 4 rutas</a>
+              <a href="#ubicacion" class="btn btn-glass btn-block">Ver cómo llegar al Km 88</a>
             </div>
             <p class="cta-tip">
-              Consejo: conserva esta página abierta en tu celular antes de iniciar el sendero para
-              consultar las descripciones incluso en zonas de baja señal.
+              Consejo de casa: deja esta guía abierta en tu celular antes de salir para consultar las
+              descripciones y tu lista incluso sin señal móvil.
             </p>
           </aside>
         </div>
@@ -862,7 +1080,7 @@
     </section>
   </main>
 
-  <!-- ===================== FOOTER ESTRUCTURADO EN COLUMNAS ===================== -->
+  <!-- ===================== FOOTER EN 4 COLUMNAS ===================== -->
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
@@ -875,24 +1093,24 @@
             </div>
           </a>
           <p class="footer-desc">
-            Hospitalidad de aventura y caminatas arqueológicas exclusivas desde la Casa Hacienda Q’ente,
-            en el Km 88 del Santuario Histórico de Machu Picchu.
+            Hospitalidad de montaña y caminatas hacia recintos incas poco visitados desde la Casa
+            Hacienda Q’ente, en el Km 88 del Santuario Histórico de Machu Picchu.
           </p>
         </div>
 
         <div class="footer-col">
           <h4>Explorar</h4>
           <ul>
-            <li><a href="#experiencia">La experiencia</a></li>
+            <li><a href="#experiencia">La vida en Q’ente</a></li>
             <li><a href="#ubicacion">Cómo llegar</a></li>
             <li><a href="#naturaleza">Clima y biodiversidad</a></li>
-            <li><a href="#basecamp">Basecamp sostenible</a></li>
-            <li><a href="#resenas">Reseñas</a></li>
+            <li><a href="#basecamp">La Hacienda sostenible</a></li>
+            <li><a href="#resenas">Cuaderno de visitas</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Caminatas</h4>
+          <h4>Nuestros senderos</h4>
           <ul>
             <li><a href="#ruta-a" data-footer-jump="ruta-a">Ruta A · Q’entemayo (2 h)</a></li>
             <li><a href="#ruta-b" data-footer-jump="ruta-b">Ruta B · Torontoy (3 h)</a></li>
@@ -902,21 +1120,21 @@
         </div>
 
         <div class="footer-col">
-          <h4>Ubicación y atención</h4>
+          <h4>Dónde encontrarnos</h4>
           <ul class="footer-info">
             <li>Casa Hacienda Q’ente, Km 88 (Q’oriwayrachina)</li>
             <li>Distrito de Machu Picchu, Urubamba · Cusco, Perú</li>
-            <li>Atención presencial diaria en recepción de la Hacienda</li>
+            <li>Atención diaria en recepción de la Hacienda</li>
           </ul>
           <div class="social-links" aria-label="Accesos rápidos">
-            <a href="#resenas" class="social-pill">Dejar reseña</a>
-            <a href="#consejos" class="social-pill">Guía de viaje</a>
+            <a href="#resenas" class="social-pill">Escribir reseña</a>
+            <a href="#consejos" class="social-pill">Checklist de mochila</a>
           </div>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 Qente Basecamp — Adventure Lodging & Tours. Todos los derechos reservados.</p>
+        <p>© 2026 Qente Basecamp — Adventure Lodging & Tours. Casa Hacienda Q’ente, Cusco.</p>
         <a href="#inicio" class="footer-top-link">Volver arriba ↑</a>
       </div>
     </div>
@@ -925,298 +1143,776 @@
   <!-- Botón flotante Volver arriba -->
   <button type="button" id="backToTop" class="back-to-top" aria-label="Volver arriba">↑</button>
 
-  <!-- Visor de fotografías a pantalla completa (Lightbox) -->
-  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Vista ampliada de fotografía">
-    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar imagen">×</button>
-    <img id="lightboxImg" src="" alt="" />
-    <p id="lightboxCaption"></p>
+  <!-- Toast sutil para confirmaciones -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ===================== VISOR LIGHTBOX COMPLETO ===================== -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-topbar">
+      <div class="lightbox-meta">
+        <span class="lightbox-route" id="lightboxTitle"></span>
+        <span class="lightbox-counter" id="lightboxCounter">1 / 1</span>
+      </div>
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar visor">×</button>
+    </div>
+
+    <div class="lightbox-stage" id="lightboxStage">
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Foto anterior">←</button>
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Foto siguiente">→</button>
+    </div>
   </div>
 
   <!-- Supabase SDK -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script>
-    // ===================== 1. NAVBAR DINÁMICA + MENÚ MÓVIL =====================
-    const navbar = document.getElementById('navbar');
-    const menuToggle = document.getElementById('menuToggle');
-    const navMenu = document.getElementById('navMenu');
-    const backToTop = document.getElementById('backToTop');
+    (() => {
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
 
-    function handleScroll() {
-      const scrolled = window.scrollY > 56;
-      navbar.classList.toggle('is-scrolled', scrolled);
-      backToTop.classList.toggle('visible', window.scrollY > 420);
-    }
+      function showToast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add('visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('visible'), 2800);
+      }
 
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    handleScroll();
+      // 1. Navbar, progreso de lectura, menú móvil y scroll-spy
+      const navbar = document.getElementById('navbar');
+      const menuToggle = document.getElementById('menuToggle');
+      const navMenu = document.getElementById('navMenu');
+      const backToTop = document.getElementById('backToTop');
+      const readingProgress = document.getElementById('readingProgress');
+      const navLinks = Array.from(document.querySelectorAll('.nav-link'));
 
-    menuToggle.addEventListener('click', () => {
-      const isOpen = navMenu.classList.toggle('open');
-      menuToggle.classList.toggle('active', isOpen);
-      menuToggle.setAttribute('aria-expanded', String(isOpen));
-    });
-
-    navMenu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
+      function closeMobileMenu() {
         navMenu.classList.remove('open');
         menuToggle.classList.remove('active');
         menuToggle.setAttribute('aria-expanded', 'false');
+      }
+
+      function handleScroll() {
+        const scrollY = window.scrollY;
+        navbar.classList.toggle('is-scrolled', scrollY > 56);
+        backToTop.classList.toggle('visible', scrollY > 420);
+
+        if (readingProgress) {
+          const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+          const ratio = maxScroll > 0 ? Math.min(100, Math.max(0, (scrollY / maxScroll) * 100)) : 0;
+          readingProgress.style.width = `${ratio}%`;
+        }
+      }
+
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+      menuToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = navMenu.classList.toggle('open');
+        menuToggle.classList.toggle('active', isOpen);
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
       });
-    });
 
-    backToTop.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
+      navMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMobileMenu));
 
-    // ===================== 2. ANIMACIONES AL HACER SCROLL =====================
-    const revealEls = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window) {
-      const revealObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      document.addEventListener('click', (e) => {
+        if (navMenu.classList.contains('open') && !navbar.contains(e.target)) closeMobileMenu();
+      });
 
-      revealEls.forEach(el => revealObserver.observe(el));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && navMenu.classList.contains('open')) {
+          closeMobileMenu();
+          menuToggle.focus();
+        }
+      });
 
-      // Animación de barras ecológicas de Holdridge
-      const holdridgeBox = document.getElementById('holdridgeBox');
-      if (holdridgeBox) {
-        const barObserver = new IntersectionObserver((entries, observer) => {
+      backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+      const spyIds = ['experiencia', 'rutas', 'ubicacion', 'naturaleza', 'basecamp', 'resenas', 'consejos'];
+      const spySections = spyIds.map(id => document.getElementById(id)).filter(Boolean);
+
+      if ('IntersectionObserver' in window && spySections.length) {
+        const spyObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            const activeHref = `#${entry.target.id}`;
+            navLinks.forEach(link => {
+              const isMatch = link.getAttribute('href') === activeHref;
+              link.classList.toggle('is-active', isMatch);
+              if (isMatch) link.setAttribute('aria-current', 'location');
+              else link.removeAttribute('aria-current');
+            });
+          });
+        }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
+        spySections.forEach(sec => spyObserver.observe(sec));
+      }
+
+      // 2. Animaciones reveal + barras Holdridge
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver((entries, observer) => {
           entries.forEach(entry => {
             if (entry.isIntersecting) {
-              entry.target.querySelectorAll('.bar-fill').forEach(bar => {
-                bar.style.width = bar.dataset.width;
-              });
+              entry.target.classList.add('is-visible');
               observer.unobserve(entry.target);
             }
           });
-        }, { threshold: 0.25 });
-        barObserver.observe(holdridgeBox);
-      }
-    } else {
-      revealEls.forEach(el => el.classList.add('is-visible'));
-      document.querySelectorAll('.bar-fill').forEach(bar => {
-        bar.style.width = bar.dataset.width;
-      });
-    }
+        }, { threshold: 0.1, rootMargin: '0px 0px -36px 0px' });
+        revealEls.forEach(el => revealObserver.observe(el));
 
-    // ===================== 3. FILTRO Y SALTO DE RUTAS =====================
-    const tabs = document.querySelectorAll('.tab');
-    const routeCards = document.querySelectorAll('.route-detail-card');
-
-    function filterRoutes(target) {
-      tabs.forEach(tab => {
-        const active = tab.dataset.filter === target;
-        tab.classList.toggle('active', active);
-        tab.setAttribute('aria-selected', String(active));
-      });
-
-      routeCards.forEach(card => {
-        const visible = target === 'all' || card.dataset.route === target;
-        card.hidden = !visible;
-        if (visible) card.classList.add('is-visible');
-      });
-    }
-
-    tabs.forEach(tab => {
-      tab.addEventListener('click', () => filterRoutes(tab.dataset.filter));
-    });
-
-    document.querySelectorAll('[data-jump], [data-footer-jump]').forEach(trigger => {
-      trigger.addEventListener('click', (e) => {
-        e.preventDefault();
-        const routeId = trigger.dataset.jump || trigger.dataset.footerJump;
-        filterRoutes(routeId);
-        const targetSection = document.getElementById('rutasDetalle');
-        if (targetSection) {
-          targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const holdridgeBox = document.getElementById('holdridgeBox');
+        if (holdridgeBox) {
+          const barObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                entry.target.querySelectorAll('.bar-fill').forEach(bar => {
+                  bar.style.width = bar.dataset.width;
+                });
+                observer.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.25 });
+          barObserver.observe(holdridgeBox);
         }
+      } else {
+        revealEls.forEach(el => el.classList.add('is-visible'));
+        document.querySelectorAll('.bar-fill').forEach(bar => { bar.style.width = bar.dataset.width; });
+      }
+
+      // 3. Asistente de ruta + pestañas + hash URL + compartir
+      const advisorData = {
+        'ruta-a': {
+          badge: 'Recomendación · Ruta A',
+          title: 'Camino de las Orquídeas y Q’entemayo',
+          meta: '1 km · ~2 horas · Nivel fácil',
+          reason: 'Perfecta para tu primera caminata: sales desde la Hacienda por el Camino de las Orquídeas, visitas las terrazas y el trono de baño del Inca, y regresas sin prisas.'
+        },
+        'ruta-b': {
+          badge: 'Recomendación · Ruta B',
+          title: 'Q’oriwayrachina y Complejo de Torontoy',
+          meta: '3.5 km · ~3 horas* · Nivel moderado',
+          reason: 'Gran equilibrio entre distancia y arquitectura: subes por escalinatas talladas en roca viva, cruzas laderas de bosque y exploras el salón de 52 ángulos en Torontoy.'
+        },
+        'ruta-c': {
+          badge: 'Recomendación · Ruta C',
+          title: 'Patallaqta (Q’ente Marca) y Pulpitiyoq',
+          meta: '6 km · ~4 horas · Nivel moderado',
+          reason: 'Ideal para caminar con paso constante por el valle hacia Huayllabamba, descubrir el poblado inca de Patallaqta, Pulpitiyoq y el canal inca que aún funciona.'
+        },
+        'ruta-d': {
+          badge: 'Recomendación · Ruta D',
+          title: 'Waynaq’ente, Machuq’ente y Tiendachayoq',
+          meta: '5 km · 4 a 5 horas · Nivel exigente',
+          reason: 'Si buscas desnivel y aventura: asciendes por Camino Inca con pontonería pluvial hacia cantería fina, centro ceremonial y caídas de agua entre montaña.'
+        }
+      };
+
+      let selectedTime = 'short';
+      let selectedEnergy = 'easy';
+
+      const advisorBadge = document.getElementById('advisorBadge');
+      const advisorTitle = document.getElementById('advisorTitle');
+      const advisorMeta = document.getElementById('advisorMeta');
+      const advisorReason = document.getElementById('advisorReason');
+      const advisorJumpBtn = document.getElementById('advisorJumpBtn');
+
+      function computeRecommendedRoute(time, energy) {
+        if (time === 'short') return 'ruta-a';
+        if (time === 'medium') {
+          if (energy === 'easy') return 'ruta-b';
+          if (energy === 'moderate') return 'ruta-c';
+          return 'ruta-d';
+        }
+        if (energy === 'easy') return 'ruta-b';
+        if (energy === 'moderate') return 'ruta-c';
+        return 'ruta-d';
+      }
+
+      function updateAdvisor() {
+        const routeId = computeRecommendedRoute(selectedTime, selectedEnergy);
+        const rec = advisorData[routeId];
+        advisorBadge.textContent = rec.badge;
+        advisorTitle.textContent = rec.title;
+        advisorMeta.textContent = rec.meta;
+        advisorReason.textContent = rec.reason;
+        advisorJumpBtn.dataset.jump = routeId;
+      }
+
+      document.querySelectorAll('[data-advisor-time]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedTime = btn.dataset.advisorTime;
+          document.querySelectorAll('[data-advisor-time]').forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-pressed', String(active));
+          });
+          updateAdvisor();
+        });
       });
-    });
 
-    // ===================== 4. LIGHTBOX DE FOTOGRAFÍAS =====================
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightboxImg');
-    const lightboxCaption = document.getElementById('lightboxCaption');
-    const lightboxClose = document.getElementById('lightboxClose');
+      document.querySelectorAll('[data-advisor-energy]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedEnergy = btn.dataset.advisorEnergy;
+          document.querySelectorAll('[data-advisor-energy]').forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-pressed', String(active));
+          });
+          updateAdvisor();
+        });
+      });
 
-    document.querySelectorAll('.photo-slot img').forEach(img => {
-      img.addEventListener('click', () => {
-        lightboxImg.src = img.src;
-        lightboxImg.alt = img.alt;
-        lightboxCaption.textContent = img.nextElementSibling ? img.nextElementSibling.textContent : img.alt;
+      const tabs = document.querySelectorAll('.tab');
+      const routeCards = document.querySelectorAll('.route-detail-card');
+      const validRouteIds = ['ruta-a', 'ruta-b', 'ruta-c', 'ruta-d'];
+
+      function filterRoutes(target, updateHash = false) {
+        const cleanTarget = validRouteIds.includes(target) ? target : 'all';
+        tabs.forEach(tab => {
+          const active = tab.dataset.filter === cleanTarget;
+          tab.classList.toggle('active', active);
+          tab.setAttribute('aria-selected', String(active));
+          if (active && window.innerWidth < 820) {
+            tab.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+          }
+        });
+
+        routeCards.forEach(card => {
+          const visible = cleanTarget === 'all' || card.dataset.route === cleanTarget;
+          card.hidden = !visible;
+          if (visible) {
+            card.classList.add('is-visible');
+            card.classList.remove('tab-enter');
+            void card.offsetWidth;
+            card.classList.add('tab-enter');
+          }
+        });
+
+        if (updateHash && window.history && window.history.replaceState) {
+          const nextHash = cleanTarget === 'all' ? '#rutasDetalle' : `#${cleanTarget}`;
+          window.history.replaceState(null, '', nextHash);
+        }
+      }
+
+      tabs.forEach(tab => tab.addEventListener('click', () => filterRoutes(tab.dataset.filter, true)));
+
+      document.querySelectorAll('[data-jump], [data-footer-jump]').forEach(trigger => {
+        trigger.addEventListener('click', (e) => {
+          e.preventDefault();
+          const routeId = trigger.dataset.jump || trigger.dataset.footerJump;
+          filterRoutes(routeId, true);
+          const targetSection = document.getElementById('rutasDetalle');
+          if (targetSection) targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      function syncRouteFromHash(shouldScroll = false) {
+        const hashId = window.location.hash.replace('#', '');
+        if (validRouteIds.includes(hashId)) {
+          filterRoutes(hashId, false);
+          if (shouldScroll) {
+            const target = document.getElementById('rutasDetalle');
+            if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120);
+          }
+        }
+      }
+
+      syncRouteFromHash(true);
+      window.addEventListener('hashchange', () => syncRouteFromHash(false));
+
+      async function copyTextFallback(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        const ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      document.querySelectorAll('.btn-share-route').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          const routeId = btn.dataset.shareRoute;
+          const title = btn.dataset.shareTitle || 'Qente Basecamp';
+          const shareUrl = `${window.location.origin}${window.location.pathname}#${routeId}`;
+          const labelSpan = btn.querySelector('span');
+
+          if (navigator.share) {
+            try {
+              await navigator.share({ title, text: `Mira esta caminata desde la Casa Hacienda Q’ente: ${title}`, url: shareUrl });
+              return;
+            } catch (err) {
+              if (err && err.name === 'AbortError') return;
+            }
+          }
+
+          try {
+            await copyTextFallback(shareUrl);
+            showToast('Enlace de la ruta copiado para compartir');
+            if (labelSpan) {
+              const original = labelSpan.textContent;
+              labelSpan.textContent = 'Copiado';
+              btn.classList.add('is-copied');
+              setTimeout(() => {
+                labelSpan.textContent = original;
+                btn.classList.remove('is-copied');
+              }, 2000);
+            }
+          } catch (_) {
+            showToast('No se pudo copiar el enlace en este navegador');
+          }
+        });
+      });
+
+      // 4. Lightbox completo (teclado, swipe, contador, restauración de foco)
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const lightboxTitle = document.getElementById('lightboxTitle');
+      const lightboxCounter = document.getElementById('lightboxCounter');
+      const lightboxClose = document.getElementById('lightboxClose');
+      const lightboxPrev = document.getElementById('lightboxPrev');
+      const lightboxNext = document.getElementById('lightboxNext');
+      const lightboxStage = document.getElementById('lightboxStage');
+
+      let currentGalleryItems = [];
+      let currentLightboxIndex = 0;
+      let lastFocusedEl = null;
+      let touchStartX = 0;
+
+      function renderLightboxSlide() {
+        const item = currentGalleryItems[currentLightboxIndex];
+        if (!item) return;
+        lightboxImg.src = item.src;
+        lightboxImg.alt = item.alt;
+        lightboxCaption.textContent = item.caption;
+        lightboxTitle.textContent = item.routeTitle;
+        lightboxCounter.textContent = `${currentLightboxIndex + 1} / ${currentGalleryItems.length}`;
+        const single = currentGalleryItems.length <= 1;
+        lightboxPrev.hidden = single;
+        lightboxNext.hidden = single;
+      }
+
+      function openLightbox(galleryEl, startIndex, triggerEl) {
+        const routeCard = galleryEl.closest('.route-detail-card');
+        const routeTitle = routeCard ? routeCard.dataset.routeTitle : 'Galería Qente Basecamp';
+        const triggers = Array.from(galleryEl.querySelectorAll('.photo-trigger'));
+
+        currentGalleryItems = triggers.map(btn => {
+          const img = btn.querySelector('img');
+          const figcap = btn.closest('.photo-slot')?.querySelector('figcaption');
+          return {
+            src: img.src,
+            alt: img.alt,
+            caption: figcap ? figcap.textContent.trim() : img.alt,
+            routeTitle
+          };
+        });
+
+        currentLightboxIndex = startIndex;
+        lastFocusedEl = triggerEl || document.activeElement;
+        renderLightboxSlide();
+
         lightbox.classList.add('open');
         lightbox.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
-      });
-    });
-
-    function closeLightbox() {
-      lightbox.classList.remove('open');
-      lightbox.setAttribute('aria-hidden', 'true');
-      document.body.style.overflow = '';
-    }
-
-    lightboxClose.addEventListener('click', closeLightbox);
-    lightbox.addEventListener('click', (e) => {
-      if (e.target === lightbox) closeLightbox();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
-    });
-
-    // ===================== 5. SELECTOR INTERACTIVO DE ESTRELLAS =====================
-    const starBtns = document.querySelectorAll('.star-btn');
-    const revCalificacion = document.getElementById('revCalificacion');
-    const starText = document.getElementById('starText');
-    const ratingLabels = {
-      1: '1 / 5 · Por mejorar',
-      2: '2 / 5 · Regular',
-      3: '3 / 5 · Buena',
-      4: '4 / 5 · Muy buena',
-      5: '5 / 5 · Excelente'
-    };
-
-    function setRating(value) {
-      revCalificacion.value = String(value);
-      starText.textContent = ratingLabels[value];
-      starBtns.forEach(btn => {
-        btn.classList.toggle('active', Number(btn.dataset.value) <= value);
-      });
-    }
-
-    starBtns.forEach(btn => {
-      btn.addEventListener('click', () => setRating(Number(btn.dataset.value)));
-    });
-
-    // ===================== 6. CARRUSEL DE RESEÑAS + SUPABASE =====================
-    const SUPABASE_URL = 'https://gcncebcupgenupmtdvdx.supabase.co';
-    const SUPABASE_KEY = 'sb_publishable_w9MAtXbn5z4rhXWfElPQKg_Ur_AaVIu';
-    const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-
-    const reviewForm = document.getElementById('reviewForm');
-    const reviewsTrack = document.getElementById('reviewsTrack');
-    const revPrev = document.getElementById('revPrev');
-    const revNext = document.getElementById('revNext');
-    const revStatus = document.getElementById('revStatus');
-    const revBtn = document.getElementById('revBtn');
-    const ratingSummary = document.getElementById('ratingSummary');
-    const ratingAverage = document.getElementById('ratingAverage');
-    const ratingStars = document.getElementById('ratingStars');
-    const ratingCount = document.getElementById('ratingCount');
-
-    function scrollCarousel(direction) {
-      const card = reviewsTrack.querySelector('.review-card');
-      const step = card ? card.offsetWidth + 20 : 340;
-      reviewsTrack.scrollBy({ left: direction * step, behavior: 'smooth' });
-    }
-
-    revPrev.addEventListener('click', () => scrollCarousel(-1));
-    revNext.addEventListener('click', () => scrollCarousel(1));
-
-    async function cargarResenas() {
-      const { data, error } = await supabaseClient
-        .from('resenas')
-        .select('nombre, ruta, calificacion, comentario, creado_en')
-        .order('creado_en', { ascending: false });
-
-      reviewsTrack.innerHTML = '';
-
-      if (error) {
-        reviewsTrack.innerHTML = '<p class="reviews-empty">No se pudieron cargar las reseñas en este momento. Intenta recargar la página.</p>';
-        return;
+        lightboxClose.focus();
       }
 
-      if (!data || data.length === 0) {
-        ratingSummary.hidden = true;
-        reviewsTrack.innerHTML = '<p class="reviews-empty">Aún no hay reseñas publicadas. ¡Sé el primero en compartir tu experiencia en Qente Basecamp!</p>';
-        return;
+      function closeLightbox() {
+        if (!lightbox.classList.contains('open')) return;
+        lightbox.classList.remove('open');
+        lightbox.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') lastFocusedEl.focus();
       }
 
-      const total = data.reduce((sum, item) => sum + Number(item.calificacion || 0), 0);
-      const promedio = total / data.length;
-      const redondeado = Math.round(promedio);
-      ratingAverage.textContent = promedio.toFixed(1);
-      ratingStars.textContent = '★'.repeat(redondeado) + '☆'.repeat(5 - redondeado);
-      ratingCount.textContent = data.length === 1 ? '1 reseña verificada' : `${data.length} reseñas verificadas`;
-      ratingSummary.hidden = false;
+      function stepLightbox(delta) {
+        if (currentGalleryItems.length <= 1) return;
+        currentLightboxIndex = (currentLightboxIndex + delta + currentGalleryItems.length) % currentGalleryItems.length;
+        renderLightboxSlide();
+      }
 
-      data.forEach(item => {
-        const card = document.createElement('article');
-        card.className = 'review-card';
-
-        const top = document.createElement('div');
-        top.className = 'review-head';
-
-        const stars = document.createElement('span');
-        stars.className = 'stars-gold';
-        const score = Math.min(5, Math.max(1, Number(item.calificacion) || 5));
-        stars.textContent = '★'.repeat(score) + '☆'.repeat(5 - score);
-        stars.setAttribute('aria-label', `${score} de 5 estrellas`);
-
-        const routeTag = document.createElement('span');
-        routeTag.className = 'tag';
-        routeTag.textContent = item.ruta;
-
-        top.append(stars, routeTag);
-
-        const comment = document.createElement('p');
-        comment.className = 'review-text';
-        comment.textContent = `“${item.comentario}”`;
-
-        const foot = document.createElement('div');
-        foot.className = 'review-foot';
-
-        const author = document.createElement('strong');
-        author.textContent = item.nombre;
-
-        const date = document.createElement('small');
-        date.textContent = new Date(item.creado_en).toLocaleDateString('es-PE', {
-          year: 'numeric',
-          month: 'short',
-          day: 'numeric'
+      document.querySelectorAll('.gallery').forEach(galleryEl => {
+        Array.from(galleryEl.querySelectorAll('.photo-trigger')).forEach((btn, idx) => {
+          btn.addEventListener('click', () => openLightbox(galleryEl, idx, btn));
         });
-
-        foot.append(author, date);
-        card.append(top, comment, foot);
-        reviewsTrack.appendChild(card);
       });
-    }
 
-    reviewForm.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      revBtn.disabled = true;
-      revStatus.className = 'form-status';
-      revStatus.textContent = 'Enviando tu reseña...';
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightboxPrev.addEventListener('click', () => stepLightbox(-1));
+      lightboxNext.addEventListener('click', () => stepLightbox(1));
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox || e.target === lightboxStage) closeLightbox();
+      });
 
-      const nuevaResena = {
-        nombre: document.getElementById('revNombre').value.trim(),
-        ruta: document.getElementById('revRuta').value,
-        calificacion: Number(revCalificacion.value),
-        comentario: document.getElementById('revComentario').value.trim(),
-        aprobado: false
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        else if (e.key === 'ArrowLeft') stepLightbox(-1);
+        else if (e.key === 'ArrowRight') stepLightbox(1);
+      });
+
+      lightboxStage.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].clientX;
+      }, { passive: true });
+
+      lightboxStage.addEventListener('touchend', (e) => {
+        const deltaX = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(deltaX) > 45) stepLightbox(deltaX > 0 ? -1 : 1);
+      }, { passive: true });
+
+      // 5. Conmutador de temporada climática
+      const seasonInfo = {
+        seca: {
+          temp: '19.4 °C – 21.9 °C',
+          night: '8 °C – 11 °C',
+          summary: 'Cielos despejados, senderos más firmes y vistas limpias hacia los andenes y montañas. Las mañanas se calientan rápido, pero al caer la tarde el aire andino se enfría pronto.',
+          gear: 'Capas ligeras respirables, bloqueador solar, gorro de sol y un abrigo térmico o polar para la tarde-noche.'
+        },
+        lluvias: {
+          temp: '14.5 °C media anual',
+          night: 'Alta humedad · 1,400 mm/año',
+          summary: 'El valle luce más verde que nunca, las cascadas de Waynaq’ente bajan con fuerza y la neblina envuelve los bosques de orquídeas. Los caminos se tornan húmedos y conviene salir temprano.',
+          gear: 'Poncho o casaca impermeable, botas con buena tracción, funda seca para tu celular y ropa de recambio ligera.'
+        }
       };
 
-      const { error } = await supabaseClient.from('resenas').insert([nuevaResena]);
+      const seasonBtns = document.querySelectorAll('.season-btn');
+      const seasonTemp = document.getElementById('seasonTemp');
+      const seasonNight = document.getElementById('seasonNight');
+      const seasonSummary = document.getElementById('seasonSummary');
+      const seasonGear = document.getElementById('seasonGear');
 
-      if (error) {
-        revStatus.className = 'form-status error';
-        revStatus.textContent = 'No se pudo enviar tu reseña. Verifica tu conexión e inténtalo nuevamente.';
-      } else {
-        revStatus.className = 'form-status success';
-        revStatus.textContent = '¡Gracias! Tu reseña fue registrada y se publicará tras una breve revisión.';
-        reviewForm.reset();
-        setRating(5);
+      seasonBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const info = seasonInfo[btn.dataset.season];
+          if (!info) return;
+          seasonBtns.forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', String(active));
+          });
+          seasonTemp.textContent = info.temp;
+          seasonNight.textContent = info.night;
+          seasonSummary.textContent = info.summary;
+          seasonGear.textContent = info.gear;
+        });
+      });
+
+      // 6. Checklist persistente en localStorage
+      const CHECKLIST_KEY = 'qente_basecamp_checklist_v1';
+      const checkInputs = Array.from(document.querySelectorAll('#prepChecklist input[type="checkbox"]'));
+      const checklistCount = document.getElementById('checklistCount');
+      const checklistBarFill = document.getElementById('checklistBarFill');
+      const checklistReset = document.getElementById('checklistReset');
+
+      function loadChecklistState() {
+        try {
+          const saved = JSON.parse(localStorage.getItem(CHECKLIST_KEY) || '[]');
+          if (Array.isArray(saved)) {
+            checkInputs.forEach(input => { input.checked = saved.includes(input.dataset.checkId); });
+          }
+        } catch (_) {}
       }
 
-      revBtn.disabled = false;
-    });
+      function saveChecklistState() {
+        const checkedIds = checkInputs.filter(i => i.checked).map(i => i.dataset.checkId);
+        try { localStorage.setItem(CHECKLIST_KEY, JSON.stringify(checkedIds)); } catch (_) {}
+      }
 
-    cargarResenas();
+      function renderChecklistProgress() {
+        const total = checkInputs.length;
+        const done = checkInputs.filter(i => i.checked).length;
+        checklistCount.textContent = `${done} de ${total} listos`;
+        checklistBarFill.style.width = `${total > 0 ? (done / total) * 100 : 0}%`;
+        checklistReset.hidden = done === 0;
+      }
+
+      loadChecklistState();
+      renderChecklistProgress();
+
+      checkInputs.forEach(input => input.addEventListener('change', () => {
+        saveChecklistState();
+        renderChecklistProgress();
+      }));
+
+      checklistReset.addEventListener('click', () => {
+        checkInputs.forEach(input => { input.checked = false; });
+        saveChecklistState();
+        renderChecklistProgress();
+        showToast('Lista de preparación reiniciada');
+      });
+
+      // 7. Estrellas accesibles + contador de caracteres
+      const starPicker = document.getElementById('starPicker');
+      const starBtns = Array.from(document.querySelectorAll('.star-btn'));
+      const revCalificacion = document.getElementById('revCalificacion');
+      const starText = document.getElementById('starText');
+      const revComentario = document.getElementById('revComentario');
+      const charCounter = document.getElementById('charCounter');
+
+      const ratingLabels = {
+        1: '1 / 5 · Podemos mejorar',
+        2: '2 / 5 · Regular',
+        3: '3 / 5 · Buena experiencia',
+        4: '4 / 5 · Muy recomendable',
+        5: '5 / 5 · Inolvidable'
+      };
+
+      let currentRating = 5;
+
+      function paintStars(value) {
+        starBtns.forEach(btn => btn.classList.toggle('active', Number(btn.dataset.value) <= value));
+        starText.textContent = ratingLabels[value];
+      }
+
+      function setRating(value, moveFocus = false) {
+        currentRating = Math.min(5, Math.max(1, value));
+        revCalificacion.value = String(currentRating);
+        starBtns.forEach(btn => {
+          const isSelected = Number(btn.dataset.value) === currentRating;
+          btn.setAttribute('aria-checked', String(isSelected));
+          btn.tabIndex = isSelected ? 0 : -1;
+        });
+        paintStars(currentRating);
+        if (moveFocus && starBtns[currentRating - 1]) starBtns[currentRating - 1].focus();
+      }
+
+      starBtns.forEach(btn => {
+        const val = Number(btn.dataset.value);
+        btn.addEventListener('click', () => setRating(val));
+        btn.addEventListener('mouseenter', () => paintStars(val));
+        btn.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowUp') { e.preventDefault(); setRating(currentRating + 1, true); }
+          else if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') { e.preventDefault(); setRating(currentRating - 1, true); }
+          else if (e.key === 'Home') { e.preventDefault(); setRating(1, true); }
+          else if (e.key === 'End') { e.preventDefault(); setRating(5, true); }
+        });
+      });
+
+      starPicker.addEventListener('mouseleave', () => paintStars(currentRating));
+
+      function updateCharCounter() {
+        const len = revComentario.value.length;
+        charCounter.textContent = `${len} / 500`;
+        charCounter.classList.toggle('near-limit', len >= 440);
+      }
+
+      revComentario.addEventListener('input', updateCharCounter);
+      updateCharCounter();
+
+      // 8. Reseñas con Supabase (filtro, skeletons, carrusel)
+      const SUPABASE_URL = 'https://gcncebcupgenupmtdvdx.supabase.co';
+      const SUPABASE_KEY = 'sb_publishable_w9MAtXbn5z4rhXWfElPQKg_Ur_AaVIu';
+      const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+      const reviewForm = document.getElementById('reviewForm');
+      const reviewsTrack = document.getElementById('reviewsTrack');
+      const revPrev = document.getElementById('revPrev');
+      const revNext = document.getElementById('revNext');
+      const revStatus = document.getElementById('revStatus');
+      const revBtn = document.getElementById('revBtn');
+      const ratingSummary = document.getElementById('ratingSummary');
+      const ratingAverage = document.getElementById('ratingAverage');
+      const ratingStars = document.getElementById('ratingStars');
+      const ratingCount = document.getElementById('ratingCount');
+      const reviewsPosition = document.getElementById('reviewsPosition');
+      const reviewFilterBtns = Array.from(document.querySelectorAll('[data-review-filter]'));
+
+      let allReviews = [];
+      let activeReviewFilter = 'all';
+
+      function updateCarouselControls() {
+        const cards = reviewsTrack.querySelectorAll('.review-card');
+        if (!cards.length) {
+          revPrev.disabled = true;
+          revNext.disabled = true;
+          reviewsPosition.textContent = '';
+          return;
+        }
+        const maxScrollLeft = reviewsTrack.scrollWidth - reviewsTrack.clientWidth;
+        const currentLeft = reviewsTrack.scrollLeft;
+        revPrev.disabled = currentLeft <= 8;
+        revNext.disabled = maxScrollLeft <= 8 || currentLeft >= maxScrollLeft - 8;
+
+        const cardStep = cards[0] ? cards[0].offsetWidth + 20 : 320;
+        const firstVisible = Math.min(cards.length, Math.max(1, Math.round(currentLeft / cardStep) + 1));
+        reviewsPosition.textContent = cards.length === 1 ? '1 reseña' : `Reseña ${firstVisible} de ${cards.length}`;
+      }
+
+      function scrollCarousel(direction) {
+        const card = reviewsTrack.querySelector('.review-card');
+        const step = card ? card.offsetWidth + 20 : 340;
+        reviewsTrack.scrollBy({ left: direction * step, behavior: 'smooth' });
+      }
+
+      revPrev.addEventListener('click', () => scrollCarousel(-1));
+      revNext.addEventListener('click', () => scrollCarousel(1));
+      reviewsTrack.addEventListener('scroll', updateCarouselControls, { passive: true });
+      window.addEventListener('resize', updateCarouselControls, { passive: true });
+
+      function renderReviewsList() {
+        reviewsTrack.innerHTML = '';
+        reviewsTrack.scrollLeft = 0;
+
+        const filtered = activeReviewFilter === 'all'
+          ? allReviews
+          : allReviews.filter(item => (item.ruta || '').toLowerCase().includes(activeReviewFilter.toLowerCase()));
+
+        if (!filtered.length) {
+          const emptyEl = document.createElement('p');
+          emptyEl.className = 'reviews-empty';
+          emptyEl.textContent = allReviews.length === 0
+            ? 'Todavía no hay notas en nuestro cuaderno de visitas. Si ya caminaste por Q’ente, nos encantará estrenarlo contigo.'
+            : 'Aún no tenemos reseñas publicadas para esa ruta en particular. Prueba viendo todas las experiencias o deja la primera.';
+          reviewsTrack.appendChild(emptyEl);
+          updateCarouselControls();
+          return;
+        }
+
+        filtered.forEach(item => {
+          const card = document.createElement('article');
+          card.className = 'review-card';
+
+          const top = document.createElement('div');
+          top.className = 'review-head';
+
+          const stars = document.createElement('span');
+          stars.className = 'stars-gold';
+          const score = Math.min(5, Math.max(1, Number(item.calificacion) || 5));
+          stars.textContent = '★'.repeat(score) + '☆'.repeat(5 - score);
+          stars.setAttribute('aria-label', `${score} de 5 estrellas`);
+
+          const routeTag = document.createElement('span');
+          routeTag.className = 'tag';
+          routeTag.textContent = item.ruta;
+          top.append(stars, routeTag);
+
+          const comment = document.createElement('p');
+          comment.className = 'review-text';
+          comment.textContent = `“${item.comentario}”`;
+
+          const foot = document.createElement('div');
+          foot.className = 'review-foot';
+
+          const author = document.createElement('strong');
+          author.textContent = item.nombre;
+
+          const date = document.createElement('small');
+          date.textContent = new Date(item.creado_en).toLocaleDateString('es-PE', {
+            year: 'numeric',
+            month: 'short',
+            day: 'numeric'
+          });
+
+          foot.append(author, date);
+          card.append(top, comment, foot);
+          reviewsTrack.appendChild(card);
+        });
+
+        requestAnimationFrame(updateCarouselControls);
+      }
+
+      reviewFilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeReviewFilter = btn.dataset.reviewFilter;
+          reviewFilterBtns.forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-pressed', String(active));
+          });
+          renderReviewsList();
+        });
+      });
+
+      async function cargarResenas() {
+        const { data, error } = await supabaseClient
+          .from('resenas')
+          .select('nombre, ruta, calificacion, comentario, creado_en')
+          .order('creado_en', { ascending: false });
+
+        if (error) {
+          reviewsTrack.innerHTML = '';
+          const errEl = document.createElement('p');
+          errEl.className = 'reviews-empty';
+          errEl.textContent = 'La señal en el valle anda caprichosa y no pudimos leer las reseñas ahora mismo. Recarga la página en un momento.';
+          reviewsTrack.appendChild(errEl);
+          updateCarouselControls();
+          return;
+        }
+
+        allReviews = Array.isArray(data) ? data : [];
+
+        if (allReviews.length > 0) {
+          const total = allReviews.reduce((sum, item) => sum + Number(item.calificacion || 0), 0);
+          const promedio = total / allReviews.length;
+          const redondeado = Math.round(promedio);
+          ratingAverage.textContent = promedio.toFixed(1);
+          ratingStars.textContent = '★'.repeat(redondeado) + '☆'.repeat(5 - redondeado);
+          ratingCount.textContent = allReviews.length === 1 ? '1 reseña verificada' : `${allReviews.length} reseñas verificadas`;
+          ratingSummary.hidden = false;
+        } else {
+          ratingSummary.hidden = true;
+        }
+
+        renderReviewsList();
+      }
+
+      reviewForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const nombre = document.getElementById('revNombre').value.trim();
+        const ruta = document.getElementById('revRuta').value;
+        const calificacion = Number(revCalificacion.value);
+        const comentario = revComentario.value.trim();
+
+        if (nombre.length < 2) {
+          revStatus.className = 'form-status error';
+          revStatus.textContent = 'Por favor, dinos tu nombre (al menos 2 letras) para firmar tu reseña.';
+          document.getElementById('revNombre').focus();
+          return;
+        }
+
+        if (comentario.length < 10) {
+          revStatus.className = 'form-status error';
+          revStatus.textContent = 'Cuéntanos un poquito más (al menos 10 caracteres) para que sirva a otros viajeros.';
+          revComentario.focus();
+          return;
+        }
+
+        revBtn.disabled = true;
+        revStatus.className = 'form-status';
+        revStatus.textContent = 'Guardando tu nota en el cuaderno de visitas...';
+
+        const nuevaResena = { nombre, ruta, calificacion, comentario, aprobado: false };
+        const { error } = await supabaseClient.from('resenas').insert([nuevaResena]);
+
+        if (error) {
+          revStatus.className = 'form-status error';
+          revStatus.textContent = 'No pudimos guardar tu reseña ahora mismo. Revisa tu conexión e inténtalo de nuevo.';
+        } else {
+          revStatus.className = 'form-status success';
+          revStatus.textContent = '¡Muchas gracias! Ya recibimos tu mensaje y aparecerá aquí en cuanto lo revisemos en recepción.';
+          reviewForm.reset();
+          setRating(5);
+          updateCharCounter();
+        }
+
+        revBtn.disabled = false;
+      });
+
+      cargarResenas();
+    })();
   </script>
 </body>
 </html>
